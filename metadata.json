@@ -1,0 +1,6 @@
+{
+  "name": "VietTree",
+  "description": "Phần mềm quản lý gia phả VietTree – Vẽ cây phả hệ trực quan, lưu trữ phả ký bảo mật và nhắc ngày giỗ Âm lịch tự động cho gia đình và dòng họ Việt Nam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
