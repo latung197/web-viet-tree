@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://viettree.io.vn/sitemap.xml
