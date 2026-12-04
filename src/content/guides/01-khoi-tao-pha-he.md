@@ -6,7 +6,7 @@ title: Khởi tạo Phả hệ & Thiết lập Tộc quy
 shortTitle: 01. Khởi tạo Phả hệ
 duration: 3 phút thực hành
 summary: Tạo tệp gia phả mới hoàn toàn ngoại tuyến, khai báo thông tin Thủy tổ, tên dòng họ, quê quán gốc và thiết lập mật khẩu bảo vệ AES-256 ngay từ bước đầu.
-youtubeUrl: https://www.youtube.com/@phanmemviettree
+youtubeUrl: https://www.youtube.com/@TungLe-wl4dx
 youtubeTitle: "Video hướng dẫn: Khởi tạo Phả hệ & Tộc quy trên VietTree"
 relatedPostSlug: cach-lap-gia-pha-chuan-truyen-thong
 shortcuts: "Ctrl + N=Tạo tệp gia phả mới | Ctrl + S=Lưu và mã hóa nhanh dữ liệu"

@@ -6,7 +6,7 @@ title: Xuất Bản In Khổ Lớn & Sao lưu Bảo mật
 shortTitle: 04. In ấn & Sao lưu
 duration: 4 phút thực hành
 summary: Dàn trang phả đồ vector sắc nét chuẩn khổ A3/A1/A0 treo nhà thờ họ, đóng gói sách phả ký PDF và tạo bản sao lưu mã hóa dài hạn.
-youtubeUrl: https://www.youtube.com/@phanmemviettree
+youtubeUrl: https://www.youtube.com/@TungLe-wl4dx
 youtubeTitle: "Video hướng dẫn: Xuất file in khổ lớn A0 & Sao lưu bảo mật"
 relatedPostSlug: in-pha-do-kho-lon-treo-nha-tho-ho
 shortcuts: "Ctrl + P=Xem trước bản in Phả đồ | Ctrl + Shift + B=Tạo bản sao lưu mã hóa"

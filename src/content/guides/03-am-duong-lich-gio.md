@@ -6,7 +6,7 @@ title: Chuẩn hóa Âm – Dương lịch & Lịch Giỗ
 shortTitle: 03. Âm – Dương lịch
 duration: 2 phút thực hành
 summary: Tự động quy đổi chính xác ngày sinh, ngày mất giữa Âm lịch và Dương lịch từ năm 1800 đến 2100, đồng thời xuất lịch nhắc ngày giỗ sang điện thoại.
-youtubeUrl: https://www.youtube.com/@phanmemviettree
+youtubeUrl: https://www.youtube.com/@TungLe-wl4dx
 youtubeTitle: "Video hướng dẫn: Quy đổi Âm – Dương lịch & Xuất lịch giỗ"
 relatedPostSlug: quy-doi-am-duong-lich-va-ngay-gio
 shortcuts: "Ctrl + L=Mở bảng tra cứu Âm – Dương lịch | Ctrl + E=Xuất lịch giỗ định dạng .ics"

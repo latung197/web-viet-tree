@@ -4,6 +4,7 @@ import {GUIDE_STEPS} from './data/guides';
 import {Navbar} from './components/Navbar';
 import {HeroSection} from './components/HeroSection';
 import {FeaturesSection} from './components/FeaturesSection';
+import {TemplateGallerySection} from './components/TemplateGallerySection';
 import {UserGuideSection} from './components/UserGuideSection';
 import {PricingSection} from './components/PricingSection';
 import {BlogSection} from './components/BlogSection';
@@ -11,6 +12,7 @@ import {DownloadSupportFooter} from './components/DownloadSupportFooter';
 import {MarkdownPostModal} from './components/MarkdownPostModal';
 import {SearchModal} from './components/SearchModal';
 import {FloatingContactButtons} from './components/FloatingContactButtons';
+import {ZaloQrModal} from './components/ZaloQrModal';
 
 export default function App() {
   const [activeGuideId, setActiveGuideId] = useState<string>(
@@ -21,6 +23,7 @@ export default function App() {
     undefined,
   );
   const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const [isZaloOpen, setIsZaloOpen] = useState(false);
   const [selectedPlanNotice, setSelectedPlanNotice] = useState<string | null>(
     null,
   );
@@ -68,6 +71,7 @@ export default function App() {
       <main>
         <HeroSection onOpenSearch={() => setIsSearchOpen(true)} />
         <FeaturesSection />
+        <TemplateGallerySection />
         <UserGuideSection
           activeGuideId={activeGuideId}
           onSelectGuide={setActiveGuideId}
@@ -78,7 +82,10 @@ export default function App() {
           onOpenPost={handleOpenPost}
           onSelectGuideFromSearch={handleSelectGuideAndScroll}
         />
-        <DownloadSupportFooter selectedPlanNotice={selectedPlanNotice} />
+        <DownloadSupportFooter
+          selectedPlanNotice={selectedPlanNotice}
+          onOpenZalo={() => setIsZaloOpen(true)}
+        />
       </main>
 
       <MarkdownPostModal
@@ -98,6 +105,11 @@ export default function App() {
       />
 
       <FloatingContactButtons />
+
+      <ZaloQrModal
+        isOpen={isZaloOpen}
+        onClose={() => setIsZaloOpen(false)}
+      />
     </div>
   );
 }

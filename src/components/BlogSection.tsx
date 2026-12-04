@@ -328,8 +328,8 @@ export function BlogSection({
                     </div>
 
                     <div className="flex items-center justify-between border-t border-[#E4DFD3]/80 px-6 py-4">
-                      <span className="font-mono text-[11px] text-[#78716C]">
-                        {post.fileName}
+                      <span className="text-xs text-[#57534E]">
+                        {post.frontmatter.author}
                       </span>
                       <button
                         type="button"

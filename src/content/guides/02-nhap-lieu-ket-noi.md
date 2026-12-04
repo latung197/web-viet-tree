@@ -6,7 +6,7 @@ title: Nhập liệu Thành viên & Kết nối Quan hệ
 shortTitle: 02. Nhập liệu & Kết nối
 duration: 5 phút thực hành
 summary: Thêm nhanh cha mẹ, vợ chồng, con cái và nhánh phụ bằng bàn phím hoặc nhập hàng loạt từ bảng tính Excel có sẵn của ban liên lạc dòng họ.
-youtubeUrl: https://www.youtube.com/@phanmemviettree
+youtubeUrl: https://www.youtube.com/@TungLe-wl4dx
 youtubeTitle: "Video hướng dẫn: Nhập liệu nhanh & Nhập từ Excel"
 relatedPostSlug: so-hoa-anh-cu-va-tu-lieu-han-nom
 shortcuts: "Tab=Thêm con trực tiếp cho nút đang chọn | Enter=Mở bảng chi tiết tiểu sử"

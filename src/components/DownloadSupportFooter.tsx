@@ -70,13 +70,13 @@ function TikTokIcon() {
 const DIRECT_CONTACT_CHANNELS = [
   {
     name: 'Zalo',
-    href: 'https://zalo.me/phanmemviettree',
+    href: 'https://zalo.me/0978366106',
     icon: ZaloIcon,
     accentClass: 'hover:border-[#0068FF] hover:text-[#0068FF]',
   },
   {
     name: 'Messenger',
-    href: 'https://m.me/phanmemviettree',
+    href: 'https://m.me/61597103061603',
     icon: MessengerIcon,
     accentClass: 'hover:border-[#0084FF] hover:text-[#0084FF]',
   },
@@ -92,13 +92,13 @@ const SOCIAL_CHANNELS = [
   {
     name: 'Facebook',
     label: 'Fanpage Facebook VietTree',
-    href: 'https://www.facebook.com/phanmemviettree',
+    href: 'https://www.facebook.com/profile.php?id=61597103061603',
     icon: FacebookIcon,
   },
   {
     name: 'YouTube',
     label: 'Kênh YouTube hướng dẫn VietTree',
-    href: 'https://www.youtube.com/@phanmemviettree',
+    href: 'https://www.youtube.com/@TungLe-wl4dx',
     icon: YouTubeIcon,
   },
   {
@@ -111,10 +111,12 @@ const SOCIAL_CHANNELS = [
 
 interface DownloadSupportFooterProps {
   selectedPlanNotice: string | null;
+  onOpenZalo: () => void;
 }
 
 export function DownloadSupportFooter({
   selectedPlanNotice,
+  onOpenZalo,
 }: DownloadSupportFooterProps) {
   const [downloadStarted, setDownloadStarted] = useState<boolean>(false);
 
@@ -268,7 +270,7 @@ export function DownloadSupportFooter({
                   </div>
                 </div>
 
-                {/* Click-to-contact messaging icons: Zalo, Messenger, Telegram */}
+                {/* Click-to-contact messaging icons: Zalo QR, Messenger, Telegram */}
                 <div>
                   <p className="text-xs font-semibold text-[#1A1815]">
                     Nhắn tin hỗ trợ trực tiếp
@@ -291,6 +293,27 @@ export function DownloadSupportFooter({
                       );
                     })}
                   </div>
+
+                  {/* Scannable Zalo QR Card */}
+                  <button
+                    type="button"
+                    onClick={onOpenZalo}
+                    className="mt-3.5 flex w-full items-center gap-3.5 rounded-xl border border-[#E4DFD3] bg-[#FAF8F3] p-3 text-left transition-colors hover:border-[#0068FF]/60"
+                  >
+                    <img
+                      src="/assets/aistudio/image_a91b6ad5.png"
+                      alt="Mã QR Zalo hỗ trợ VietTree"
+                      className="h-18 w-18 shrink-0 rounded-lg border border-[#E4DFD3] bg-white p-1 object-contain"
+                    />
+                    <div className="min-w-0">
+                      <p className="text-xs font-semibold text-[#1A1815]">
+                        Quét mã QR để nhắn Zalo VietTree
+                      </p>
+                      <p className="mt-0.5 text-xs leading-relaxed text-[#57534E]">
+                        Mở Zalo trên điện thoại và quét trực tiếp hoặc bấm vào đây để phóng to mã QR.
+                      </p>
+                    </div>
+                  </button>
                 </div>
 
                 {/* Official Social Channels: Facebook, YouTube, TikTok */}

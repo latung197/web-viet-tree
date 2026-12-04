@@ -173,8 +173,10 @@ export function MarkdownPostModal({
           {/* Footer metadata */}
           <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-[#E4DFD3] pt-6 text-xs text-[#57534E]">
             <span>
-              Tệp nguồn tĩnh:{' '}
-              <code className="font-mono text-[#1A1815]">{post.fileName}</code>
+              Tác giả:{' '}
+              <strong className="font-medium text-[#1A1815]">
+                {post.frontmatter.author}
+              </strong>
             </span>
             <button
               type="button"

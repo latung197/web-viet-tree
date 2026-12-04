@@ -4,9 +4,9 @@ export function FloatingContactButtons() {
       aria-label="Liên hệ nhanh qua Zalo và Messenger"
       className="fixed right-4 bottom-5 z-30 flex flex-col gap-3 sm:right-6 sm:bottom-6"
     >
-      {/* Prominent Zalo Button */}
+      {/* Prominent Zalo Button — direct Zalo chat link */}
       <a
-        href="https://zalo.me/phanmemviettree"
+        href="https://zalo.me/0978366106"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Nhắn tin Zalo hỗ trợ VietTree"
@@ -23,7 +23,7 @@ export function FloatingContactButtons() {
 
       {/* Prominent Messenger Button */}
       <a
-        href="https://m.me/phanmemviettree"
+        href="https://m.me/61597103061603"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Nhắn tin Messenger Fanpage VietTree"

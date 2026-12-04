@@ -258,10 +258,16 @@ export function FeaturesSection() {
                 <p className="mt-2.5 text-sm leading-relaxed text-[#57534E]">
                   Xem trước đúng như bản in thật, hỗ trợ in thẳng ra giấy, xuất PDF Vector, bảng tính Excel, CSV với đầy đủ ngày mất Dương – Âm lịch và Can Chi.
                 </p>
-                <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1.5 font-mono text-xs text-[#17594A]">
+                <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1.5 font-mono text-xs text-[#17594A]">
                   <span>• In ra giấy / PDF</span>
                   <span>• Lưu Excel / CSV</span>
                 </div>
+                <a
+                  href="#mau-pha-do"
+                  className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#B93822] transition-colors hover:text-[#9C2C19]"
+                >
+                  Xem bộ mẫu rồng tre & tối giản →
+                </a>
               </div>
 
               <div className="md:col-span-7">
