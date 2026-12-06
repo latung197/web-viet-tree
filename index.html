@@ -3,18 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VietTree – Phần mềm Quản lý & Vẽ Cây Gia Phả Dòng Họ Trên Máy Tính</title>
+    <title>VietTree – Phần mềm Gia Phả Offline & Vẽ Cây Gia Phả Trên Máy Tính</title>
     <meta
       name="description"
-      content="Phần mềm viết gia phả dòng họ trên máy tính Windows dễ dùng nhất cho người Việt. Chỉ cần nhập tên là tự động vẽ cây gia phả, phả đồ tổ tiên đẹp và xuất file in ấn sắc nét."
+      content="Phần mềm làm gia phả offline trên máy tính Windows dễ dùng nhất cho người Việt. Chạy không cần mạng Internet, bảo mật tuyệt đối, chỉ cần nhập tên là tự động vẽ cây gia phả và xuất file in nét."
     />
     <meta
       name="keywords"
-      content="phần mềm gia phả, vẽ cây gia phả, phần mềm viết gia phả, cách làm gia phả trên máy tính, tải phần mềm gia phả miễn phí, phần mềm lập gia phả tiếng việt, vẽ gia phả dòng họ, mẫu cây gia phả đẹp, phần mềm làm phả đồ, quản lý gia phả tổ tiên"
+      content="phần mềm gia phả offline, phần mềm gia phả, vẽ cây gia phả, phần mềm viết gia phả, cách làm gia phả trên máy tính, làm gia phả không cần mạng, tải phần mềm gia phả miễn phí, phần mềm lập gia phả tiếng việt, vẽ gia phả dòng họ, mẫu cây gia phả đẹp, phần mềm làm phả đồ, quản lý gia phả tổ tiên"
     />
     <link rel="canonical" href="https://viettree.io.vn" />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#FAF8F3" />
+
+    <!-- Favicon & Biểu tượng hiển thị trên Google Search -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
 
     <!-- Thẻ hiển thị ảnh & mô tả đẹp khi gửi link qua Zalo / Facebook -->
     <meta property="og:type" content="website" />
@@ -23,11 +31,11 @@
     <meta property="og:url" content="https://viettree.io.vn" />
     <meta
       property="og:title"
-      content="VietTree – Phần mềm Vẽ Cây Gia Phả Dòng Họ Dễ Dùng Trên Máy Tính"
+      content="VietTree – Phần mềm Gia Phả Offline & Vẽ Cây Gia Phả Trên Máy Tính"
     />
     <meta
       property="og:description"
-      content="Nhập tên thành viên là tự động vẽ cây gia phả dòng họ chuẩn đẹp, xuất file PDF/ảnh nét căng để in khổ lớn treo nhà thờ họ. Tải dùng thử miễn phí."
+      content="Phần mềm gia phả offline chạy độc lập trên Windows không cần Internet. Nhập tên thành viên là tự động vẽ cây gia phả dòng họ chuẩn đẹp, xuất PDF/ảnh nét căng để in khổ lớn."
     />
     <meta property="og:image" content="https://viettree.io.vn/assets/aistudio/image_a9c89ab3.png" />
 
@@ -35,11 +43,11 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="VietTree – Phần mềm Vẽ Cây Gia Phả Dòng Họ Dễ Dùng Trên Máy Tính"
+      content="VietTree – Phần mềm Gia Phả Offline & Vẽ Cây Gia Phả Trên Máy Tính"
     />
     <meta
       name="twitter:description"
-      content="Nhập tên thành viên là tự động vẽ cây gia phả dòng họ chuẩn đẹp, xuất file PDF/ảnh nét căng để in khổ lớn treo nhà thờ họ. Tải dùng thử miễn phí."
+      content="Phần mềm gia phả offline chạy độc lập trên Windows không cần Internet. Nhập tên thành viên là tự động vẽ cây gia phả dòng họ chuẩn đẹp, xuất PDF/ảnh nét căng để in khổ lớn."
     />
     <meta name="twitter:image" content="https://viettree.io.vn/assets/aistudio/image_a9c89ab3.png" />
 
@@ -55,12 +63,42 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "VietTree",
+        "url": "https://viettree.io.vn",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://viettree.io.vn/assets/aistudio/viettree_ecb80882.png",
+          "width": 256,
+          "height": 256
+        },
+        "email": "phanmemviettree@gmail.com",
+        "sameAs": [
+          "https://www.facebook.com/profile.php?id=61597103061603",
+          "https://www.youtube.com/@TungLe-wl4dx"
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "VietTree",
+        "alternateName": "Phần mềm Gia Phả Offline VietTree",
+        "url": "https://viettree.io.vn"
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "VietTree",
+        "url": "https://viettree.io.vn",
+        "image": "https://viettree.io.vn/assets/aistudio/viettree_ecb80882.png",
         "applicationCategory": "LifestyleApplication",
         "operatingSystem": "Windows 10, Windows 11",
         "inLanguage": "vi",
-        "description": "Phần mềm quản lý gia phả trực quan hỗ trợ Âm - Dương lịch, xuất phả đồ in khổ lớn và bảo mật dữ liệu ngoại tuyến cho gia đình và dòng họ Việt Nam.",
+        "description": "Phần mềm quản lý gia phả offline trực quan hỗ trợ Âm - Dương lịch, xuất phả đồ in khổ lớn và bảo mật dữ liệu ngoại tuyến cho gia đình và dòng họ Việt Nam.",
         "softwareVersion": "0.1.1",
         "offers": [
           {

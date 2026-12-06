@@ -24,13 +24,20 @@ export function Navbar({onNavigate}: NavbarProps) {
   return (
     <header className="sticky top-0 z-40 border-b border-[#E4DFD3] bg-[#FAF8F3]/95 backdrop-blur-sm">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-8 px-4 sm:h-20 sm:px-6 lg:px-8">
-        {/* Zone 1: Single text wordmark */}
+        {/* Zone 1: Brand mark + wordmark */}
         <a
           href="#top"
           onClick={handleLinkClick}
-          className="font-display text-2xl font-bold tracking-tight text-[#1A1815] sm:text-[1.75rem] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B93822]"
+          className="inline-flex items-center gap-2.5 font-display text-2xl font-bold tracking-tight text-[#1A1815] sm:text-[1.75rem] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B93822]"
         >
-          VietTree
+          <img
+            src="/assets/aistudio/viettree_ecb80882.png"
+            alt="Logo VietTree"
+            width={34}
+            height={34}
+            className="h-8 w-8 rounded-lg object-contain sm:h-9 sm:w-9"
+          />
+          <span>VietTree</span>
         </a>
 
         {/* Zone 2: 5 concise single-line nav links */}

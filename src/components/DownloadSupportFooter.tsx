@@ -502,11 +502,18 @@ export function DownloadSupportFooter({
           <div>
             <a
               href="#top"
-              className="font-display text-lg font-bold tracking-tight text-[#1A1815]"
+              className="inline-flex items-center gap-2 font-display text-lg font-bold tracking-tight text-[#1A1815]"
             >
-              VietTree
+              <img
+                src="/assets/aistudio/viettree_ecb80882.png"
+                alt="Logo VietTree"
+                width={28}
+                height={28}
+                className="h-7 w-7 rounded-md object-contain"
+              />
+              <span>VietTree</span>
             </a>
-            <p className="mt-1 text-xs text-[#57534E]">
+            <p className="mt-1.5 text-xs text-[#57534E]">
               Phần mềm Quản lý Gia phả Việt Nam cho Windows · Văn phòng hỗ trợ: Hà Nội.
             </p>
           </div>
