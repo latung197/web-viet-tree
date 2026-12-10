@@ -36,6 +36,76 @@
   }
 }
 
+@keyframes halo-ring-expand {
+  0% {
+    transform: scale(0.96);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(1.14);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.14);
+    opacity: 0;
+  }
+}
+
+@keyframes halo-glow-zalo {
+  0%,
+  100% {
+    box-shadow:
+      0 0 12px rgba(0, 104, 255, 0.45),
+      0 0 26px rgba(56, 189, 248, 0.32);
+  }
+  50% {
+    box-shadow:
+      0 0 20px rgba(0, 104, 255, 0.75),
+      0 0 40px rgba(56, 189, 248, 0.58);
+  }
+}
+
+@keyframes halo-glow-messenger {
+  0%,
+  100% {
+    box-shadow:
+      0 0 12px rgba(0, 132, 255, 0.45),
+      0 0 26px rgba(168, 85, 247, 0.32);
+  }
+  50% {
+    box-shadow:
+      0 0 20px rgba(0, 132, 255, 0.75),
+      0 0 40px rgba(168, 85, 247, 0.56);
+  }
+}
+
+.halo-zalo {
+  animation: halo-glow-zalo 2.2s ease-in-out infinite;
+}
+
+.halo-messenger {
+  animation: halo-glow-messenger 2.2s ease-in-out infinite 0.55s;
+}
+
+.halo-ring-zalo::before,
+.halo-ring-messenger::before {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  pointer-events: none;
+  animation: halo-ring-expand 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.halo-ring-zalo::before {
+  border: 2px solid rgba(56, 189, 248, 0.72);
+}
+
+.halo-ring-messenger::before {
+  border: 2px solid rgba(167, 139, 250, 0.72);
+  animation-delay: 0.55s;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

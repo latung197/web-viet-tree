@@ -1,18 +1,19 @@
-import {useEffect, useState, type FormEvent} from 'react';
+import {useState} from 'react';
 import {
   CheckCircle2,
   Download,
   Mail,
   MapPin,
-  MessageSquare,
+  MessageCircle,
+  QrCode,
 } from 'lucide-react';
 
 const OFFICIAL_RELEASE = {
-  version: 'v0.1.1',
+  version: 'v0.2.0',
   label: 'Bộ cài đặt Windows (.exe)',
   arch: 'Windows 64-bit · Trình cài đặt chuẩn',
   downloadUrl:
-    'https://github.com/latung197/updateviettree/releases/download/v0.1.1/VietTree-Setup-0.1.1.exe',
+    'https://github.com/latung197/updateviettree/releases/download/v0.2.0/VietTree-Setup-0.2.0.exe',
   requirement: 'Windows 10 / 11 (64-bit)',
 };
 
@@ -20,7 +21,7 @@ function ZaloIcon() {
   return (
     <span
       aria-hidden="true"
-      className="inline-flex h-5 items-center justify-center rounded bg-[#0068FF] px-1.5 font-sans text-[10px] font-extrabold tracking-tight text-white leading-none"
+      className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white font-sans text-[11px] font-extrabold tracking-tight text-[#0068FF] shadow-sm leading-none"
     >
       Zalo
     </span>
@@ -29,9 +30,14 @@ function ZaloIcon() {
 
 function MessengerIcon() {
   return (
-    <svg viewBox="0 0 24 24" className="h-4 w-4" aria-hidden="true" fill="currentColor">
-      <path d="M12 2C6.48 2 2 6.14 2 11.25c0 2.91 1.46 5.5 3.74 7.2V22l3.43-1.88c.9.25 1.85.38 2.83.38 5.52 0 10-4.14 10-9.25S17.52 2 12 2Zm1 12.45-2.55-2.72-4.97 2.72 5.47-5.8 2.61 2.72 4.91-2.72L13 14.45Z" />
-    </svg>
+    <span
+      aria-hidden="true"
+      className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white text-[#0084FF] shadow-sm"
+    >
+      <svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor">
+        <path d="M12 2C6.48 2 2 6.14 2 11.25c0 2.91 1.46 5.5 3.74 7.2V22l3.43-1.88c.9.25 1.85.38 2.83.38 5.52 0 10-4.14 10-9.25S17.52 2 12 2Zm1 12.45-2.55-2.72-4.97 2.72 5.47-5.8 2.61 2.72 4.91-2.72L13 14.45Z" />
+      </svg>
+    </span>
   );
 }
 
@@ -45,48 +51,47 @@ function TelegramIcon() {
 
 function FacebookIcon() {
   return (
-    <svg viewBox="0 0 24 24" className="h-4 w-4" aria-hidden="true" fill="currentColor">
-      <path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.54-1.5h1.65V4.62c-.29-.04-1.26-.12-2.4-.12-2.38 0-4 1.45-4 4.12v2.28H7.6V14h2.7v8h3.2Z" />
+    <svg viewBox="0 0 24 24" className="h-5 w-5 shrink-0" aria-hidden="true">
+      <rect width="24" height="24" rx="6" fill="#1877F2" />
+      <path
+        fill="#FFFFFF"
+        d="M15.12 13.5l.44-2.86h-2.75V8.78c0-.78.38-1.54 1.61-1.54h1.25V4.8s-1.13-.19-2.22-.19c-2.26 0-3.74 1.37-3.74 3.85v2.18H7.2v2.86h2.51V21h3.1v-7.5h2.31z"
+      />
     </svg>
   );
 }
 
 function YouTubeIcon() {
   return (
-    <svg viewBox="0 0 24 24" className="h-4 w-4" aria-hidden="true" fill="currentColor">
-      <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.2 28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.1V8.9l5.2 3.1-5.2 3.1Z" />
+    <svg viewBox="0 0 24 24" className="h-5 w-5 shrink-0" aria-hidden="true">
+      <path
+        fill="#FF0000"
+        d="M22.54 6.42a2.78 2.78 0 0 0-1.94-1.96C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.94 1.96C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58Z"
+      />
+      <path fill="#FFFFFF" d="M9.75 15.02V8.98L15.2 12l-5.45 3.02Z" />
     </svg>
   );
 }
 
 function TikTokIcon() {
   return (
-    <svg viewBox="0 0 24 24" className="h-4 w-4" aria-hidden="true" fill="currentColor">
-      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.3 0 .59.04.86.12V9a6.33 6.33 0 0 0-.86-.06A6.34 6.34 0 0 0 3.15 15.3 6.34 6.34 0 0 0 9.49 21.6a6.34 6.34 0 0 0 6.34-6.34V8.42a8.2 8.2 0 0 0 4.76 1.52V6.5c-.34 0-.68.07-1 .19Z" />
+    <svg viewBox="0 0 24 24" className="h-5 w-5 shrink-0" aria-hidden="true">
+      <rect width="24" height="24" rx="6" fill="#0F0F12" />
+      <path
+        fill="#25F4EE"
+        d="M15.86 7.5a3.7 3.7 0 0 1-2.28-2.9V4.2h-2.18v9.44a2.06 2.06 0 0 1-2.06 1.84 2.06 2.06 0 0 1-2.06-2.06 2.06 2.06 0 0 1 2.06-2.06c.22 0 .43.03.62.09V9.2a4.33 4.33 0 0 0-.62-.05 4.26 4.26 0 0 0-4.26 4.26 4.26 4.26 0 0 0 4.26 4.26 4.26 4.26 0 0 0 4.26-4.26V8.95a5.9 5.9 0 0 0 3.38 1.07V7.83c-.4 0-.77-.12-1.12-.33Z"
+      />
+      <path
+        fill="#FE2C55"
+        d="M16.58 8.05a3.7 3.7 0 0 1-2.28-2.9V4.75h-2.18v9.44a2.06 2.06 0 0 1-2.06 1.84 2.06 2.06 0 0 1-2.06-2.06 2.06 2.06 0 0 1 2.06-2.06c.22 0 .43.03.62.09V9.75a4.33 4.33 0 0 0-.62-.05A4.26 4.26 0 0 0 5.8 13.96a4.26 4.26 0 0 0 4.26 4.26 4.26 4.26 0 0 0 4.26-4.26V9.5a5.9 5.9 0 0 0 3.38 1.07V8.38c-.4 0-.77-.12-1.12-.33Z"
+      />
+      <path
+        fill="#FFFFFF"
+        d="M16.22 7.78a3.7 3.7 0 0 1-2.28-2.9V4.48h-2.18v9.44a2.06 2.06 0 0 1-2.06 1.84 2.06 2.06 0 0 1-2.06-2.06 2.06 2.06 0 0 1 2.06-2.06c.22 0 .43.03.62.09V9.48a4.33 4.33 0 0 0-.62-.05 4.26 4.26 0 0 0-4.26 4.26 4.26 4.26 0 0 0 4.26 4.26 4.26 4.26 0 0 0 4.26-4.26V9.23a5.9 5.9 0 0 0 3.38 1.07V8.11c-.4 0-.77-.12-1.12-.33Z"
+      />
     </svg>
   );
 }
-
-const DIRECT_CONTACT_CHANNELS = [
-  {
-    name: 'Zalo',
-    href: 'https://zalo.me/0978366106',
-    icon: ZaloIcon,
-    accentClass: 'hover:border-[#0068FF] hover:text-[#0068FF]',
-  },
-  {
-    name: 'Messenger',
-    href: 'https://m.me/61597103061603',
-    icon: MessengerIcon,
-    accentClass: 'hover:border-[#0084FF] hover:text-[#0084FF]',
-  },
-  {
-    name: 'Telegram',
-    href: 'https://t.me/phanmemviettree',
-    icon: TelegramIcon,
-    accentClass: 'hover:border-[#229ED9] hover:text-[#229ED9]',
-  },
-];
 
 const SOCIAL_CHANNELS = [
   {
@@ -94,18 +99,24 @@ const SOCIAL_CHANNELS = [
     label: 'Fanpage Facebook VietTree',
     href: 'https://www.facebook.com/profile.php?id=61597103061603',
     icon: FacebookIcon,
+    buttonClass:
+      'border-[#1877F2]/30 bg-[#1877F2]/[0.06] text-[#1877F2] hover:border-[#1877F2] hover:bg-[#1877F2]/[0.12]',
   },
   {
     name: 'YouTube',
     label: 'Kênh YouTube hướng dẫn VietTree',
     href: 'https://www.youtube.com/@TungLe-wl4dx',
     icon: YouTubeIcon,
+    buttonClass:
+      'border-[#FF0000]/30 bg-[#FF0000]/[0.05] text-[#CC0000] hover:border-[#FF0000] hover:bg-[#FF0000]/[0.11]',
   },
   {
     name: 'TikTok',
     label: 'Kênh TikTok VietTree',
     href: 'https://www.tiktok.com/@phanmemviettree',
     icon: TikTokIcon,
+    buttonClass:
+      'border-[#1A1815]/25 bg-[#1A1815]/[0.05] text-[#1A1815] hover:border-[#1A1815] hover:bg-[#1A1815]/[0.1]',
   },
 ];
 
@@ -120,71 +131,16 @@ export function DownloadSupportFooter({
 }: DownloadSupportFooterProps) {
   const [downloadStarted, setDownloadStarted] = useState<boolean>(false);
 
-  // Support form state
-  const [fullName, setFullName] = useState('');
-  const [contactInfo, setContactInfo] = useState('');
-  const [topic, setTopic] = useState('Hỗ trợ cài đặt & sử dụng');
-  const [message, setMessage] = useState('');
-  const [formError, setFormError] = useState<string | null>(null);
-  const [submittedReceipt, setSubmittedReceipt] = useState<{
-    name: string;
-    contact: string;
-  } | null>(null);
-
-  useEffect(() => {
-    if (selectedPlanNotice) {
-      setTopic(`Đăng ký bản quyền: ${selectedPlanNotice}`);
-    }
-  }, [selectedPlanNotice]);
-
-  const handleSupportSubmit = (e: FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    setFormError(null);
-
-    const trimmedName = fullName.trim();
-    const trimmedContact = contactInfo.trim();
-    const trimmedMessage = message.trim();
-
-    if (trimmedName.length < 2) {
-      setFormError('Vui lòng nhập họ và tên của bạn.');
-      return;
-    }
-
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    const phoneDigits = trimmedContact.replace(/[\s.-]/g, '');
-    const phoneRegex = /^(\+84|0)[0-9]{8,10}$/;
-
-    if (!emailRegex.test(trimmedContact) && !phoneRegex.test(phoneDigits)) {
-      setFormError(
-        'Vui lòng nhập đúng định dạng Email hoặc Số Zalo liên hệ.',
-      );
-      return;
-    }
-
-    if (trimmedMessage.length < 10) {
-      setFormError('Vui lòng mô tả ngắn gọn câu hỏi hoặc vấn đề (tối thiểu 10 ký tự).');
-      return;
-    }
-
-    setSubmittedReceipt({
-      name: trimmedName,
-      contact: trimmedContact,
-    });
-    setFullName('');
-    setContactInfo('');
-    setMessage('');
-  };
-
   return (
     <>
-      {/* Download & Support Zone at the bottom of the page */}
+      {/* Download & Direct Support Zone */}
       <section
         id="tai-ve"
         className="border-b border-[#E4DFD3] bg-white py-16 sm:py-20 lg:py-24"
       >
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
-            {/* Left Column: Official Windows Software Downloads & Direct Contact */}
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
+            {/* Left Column: Official Windows Software Downloads & Info */}
             <div className="lg:col-span-6">
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#B93822]">
                 Tải phần mềm VietTree {OFFICIAL_RELEASE.version}
@@ -229,13 +185,13 @@ export function DownloadSupportFooter({
                       aria-hidden="true"
                     />
                     <span>
-                      Đang tải bộ cài đặt <strong>VietTree {OFFICIAL_RELEASE.version}</strong> cho Windows. Nếu trình duyệt chưa tự tải hoặc cần hỗ trợ cài đặt từ xa, hãy nhắn qua Zalo hoặc biểu mẫu bên cạnh.
+                      Đang tải bộ cài đặt <strong>VietTree {OFFICIAL_RELEASE.version}</strong> cho Windows. Nếu trình duyệt chưa tự tải hoặc cần hỗ trợ cài đặt từ xa, hãy nhắn ngay qua Zalo hoặc Messenger bên cạnh.
                     </span>
                   </p>
                 )}
               </div>
 
-              {/* Direct Support Contact Channels (Email + Office + Instant Chat + Socials) */}
+              {/* Email + Office + Official Social Channels */}
               <div className="mt-8 space-y-6 border-t border-[#E4DFD3] pt-6">
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                   <div className="flex items-start gap-3">
@@ -270,53 +226,6 @@ export function DownloadSupportFooter({
                   </div>
                 </div>
 
-                {/* Click-to-contact messaging icons: Zalo QR, Messenger, Telegram */}
-                <div>
-                  <p className="text-xs font-semibold text-[#1A1815]">
-                    Nhắn tin hỗ trợ trực tiếp
-                  </p>
-                  <div className="mt-2.5 flex flex-wrap items-center gap-2.5">
-                    {DIRECT_CONTACT_CHANNELS.map((item) => {
-                      const IconComponent = item.icon;
-                      return (
-                        <a
-                          key={item.name}
-                          href={item.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label={`Liên hệ nhanh qua ${item.name}`}
-                          className={`inline-flex min-h-[42px] items-center gap-2 rounded-lg border border-[#E4DFD3] bg-[#FAF8F3] px-3.5 py-2 text-xs font-semibold text-[#1A1815] transition-colors ${item.accentClass}`}
-                        >
-                          <IconComponent />
-                          <span>{item.name}</span>
-                        </a>
-                      );
-                    })}
-                  </div>
-
-                  {/* Scannable Zalo QR Card */}
-                  <button
-                    type="button"
-                    onClick={onOpenZalo}
-                    className="mt-3.5 flex w-full items-center gap-3.5 rounded-xl border border-[#E4DFD3] bg-[#FAF8F3] p-3 text-left transition-colors hover:border-[#0068FF]/60"
-                  >
-                    <img
-                      src="/assets/aistudio/image_a91b6ad5.png"
-                      alt="Mã QR Zalo hỗ trợ VietTree"
-                      className="h-18 w-18 shrink-0 rounded-lg border border-[#E4DFD3] bg-white p-1 object-contain"
-                    />
-                    <div className="min-w-0">
-                      <p className="text-xs font-semibold text-[#1A1815]">
-                        Quét mã QR để nhắn Zalo VietTree
-                      </p>
-                      <p className="mt-0.5 text-xs leading-relaxed text-[#57534E]">
-                        Mở Zalo trên điện thoại và quét trực tiếp hoặc bấm vào đây để phóng to mã QR.
-                      </p>
-                    </div>
-                  </button>
-                </div>
-
-                {/* Official Social Channels: Facebook, YouTube, TikTok */}
                 <div>
                   <p className="text-xs font-semibold text-[#1A1815]">
                     Fanpage & Kênh video hướng dẫn
@@ -331,7 +240,7 @@ export function DownloadSupportFooter({
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={social.label}
-                          className="inline-flex min-h-[42px] items-center gap-2 rounded-lg border border-[#E4DFD3] bg-white px-3.5 py-2 text-xs font-semibold text-[#57534E] transition-colors hover:border-[#B93822]/50 hover:text-[#B93822]"
+                          className={`inline-flex min-h-[42px] items-center gap-2 rounded-lg border px-3.5 py-2 text-xs font-semibold transition-all duration-200 hover:-translate-y-0.5 ${social.buttonClass}`}
                         >
                           <IconComponent />
                           <span>{social.name}</span>
@@ -343,153 +252,113 @@ export function DownloadSupportFooter({
               </div>
             </div>
 
-            {/* Right Column: Technical Support Request Form */}
+            {/* Right Column: Prominent Instant Contact (Zalo, Messenger & QR) */}
             <div className="lg:col-span-6">
               <div className="rounded-xl border border-[#E4DFD3] bg-[#FAF8F3] p-6 sm:p-8">
                 <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#17594A]">
-                  <MessageSquare className="h-4 w-4" aria-hidden="true" />
+                  <MessageCircle className="h-4 w-4" aria-hidden="true" />
                   Liên hệ hỗ trợ kỹ thuật & đăng ký bản quyền
                 </div>
                 <h3 className="mt-3 font-display text-2xl font-semibold text-[#1A1815]">
-                  Gửi yêu cầu cho đội ngũ VietTree
+                  Nhắn tin trực tiếp với đội ngũ VietTree
                 </h3>
-                <p className="mt-2 text-sm text-[#57534E]">
-                  Chúng tôi hỗ trợ miễn phí chuyển dữ liệu từ Excel, khôi phục tệp phả cũ và cài đặt từ xa trên Windows.
+                <p className="mt-2 text-sm leading-relaxed text-[#57534E]">
+                  Hỗ trợ miễn phí chuyển dữ liệu từ Excel, khôi phục tệp phả cũ, hướng dẫn cài đặt từ xa trên Windows và cấp mã bản quyền nhanh chóng.
                 </p>
 
                 {selectedPlanNotice && (
-                  <div className="mt-4 rounded-lg border border-[#17594A]/30 bg-white px-4 py-2.5 text-xs font-medium text-[#17594A]">
-                    Bạn đang chọn: <strong>{selectedPlanNotice}</strong>
+                  <div className="mt-4 rounded-lg border border-[#17594A]/35 bg-white px-4 py-3 text-xs leading-relaxed text-[#17594A]">
+                    Bạn đang quan tâm: <strong>{selectedPlanNotice}</strong>. Hãy bấm nút Zalo hoặc Messenger bên dưới để được kích hoạt ngay.
                   </div>
                 )}
 
-                {submittedReceipt ? (
-                  <div className="mt-6 rounded-xl border border-[#17594A]/35 bg-white p-6">
-                    <p className="font-display text-lg font-semibold text-[#17594A]">
-                      Đã tiếp nhận yêu cầu hỗ trợ
+                {/* Radiant Glowing Zalo & Messenger Call-to-Action Buttons */}
+                <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  <a
+                    href="https://zalo.me/0978366106"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Liên hệ ngay qua Zalo VietTree"
+                    className="halo-zalo halo-ring-zalo group relative flex items-center justify-between gap-3 rounded-xl bg-gradient-to-r from-[#0068FF] to-[#0EA5E9] px-4 py-3.5 text-white ring-2 ring-white transition-transform duration-200 hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0068FF]"
+                  >
+                    <div className="flex items-center gap-3">
+                      <ZaloIcon />
+                      <div>
+                        <p className="text-xs font-medium text-white/90">
+                          Zalo hỗ trợ
+                        </p>
+                        <p className="text-sm font-bold tracking-wide text-white">
+                          Liên hệ ngay
+                        </p>
+                      </div>
+                    </div>
+                    <span className="rounded-full bg-white/20 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur-xs">
+                      Chat
+                    </span>
+                  </a>
+
+                  <a
+                    href="https://m.me/61597103061603"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Liên hệ ngay qua Messenger Fanpage VietTree"
+                    className="halo-messenger halo-ring-messenger group relative flex items-center justify-between gap-3 rounded-xl bg-gradient-to-r from-[#0084FF] via-[#6366F1] to-[#A855F7] px-4 py-3.5 text-white ring-2 ring-white transition-transform duration-200 hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0084FF]"
+                  >
+                    <div className="flex items-center gap-3">
+                      <MessengerIcon />
+                      <div>
+                        <p className="text-xs font-medium text-white/90">
+                          Messenger
+                        </p>
+                        <p className="text-sm font-bold tracking-wide text-white">
+                          Liên hệ ngay
+                        </p>
+                      </div>
+                    </div>
+                    <span className="rounded-full bg-white/20 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur-xs">
+                      Chat
+                    </span>
+                  </a>
+                </div>
+
+                {/* Telegram Secondary Link */}
+                <div className="mt-4 flex items-center justify-between rounded-lg border border-[#E4DFD3] bg-white px-4 py-2.5">
+                  <span className="text-xs font-medium text-[#57534E]">
+                    Hoặc nhắn qua kênh Telegram chính thức
+                  </span>
+                  <a
+                    href="https://t.me/phanmemviettree"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Liên hệ nhanh qua Telegram"
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#229ED9] hover:underline"
+                  >
+                    <TelegramIcon />
+                    <span>Telegram</span>
+                  </a>
+                </div>
+
+                {/* Scannable Zalo QR Card */}
+                <button
+                  type="button"
+                  onClick={onOpenZalo}
+                  className="mt-5 flex w-full items-center gap-4 rounded-xl border border-[#E4DFD3] bg-white p-3.5 text-left transition-colors hover:border-[#0068FF]/60"
+                >
+                  <img
+                    src="/assets/aistudio/image_a91b6ad5.png"
+                    alt="Mã QR Zalo hỗ trợ VietTree"
+                    className="h-20 w-20 shrink-0 rounded-lg border border-[#E4DFD3] bg-white p-1 object-contain"
+                  />
+                  <div className="min-w-0">
+                    <div className="flex items-center gap-1.5 text-xs font-semibold text-[#0068FF]">
+                      <QrCode className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Quét mã QR Zalo · Liên hệ ngay</span>
+                    </div>
+                    <p className="mt-1 text-xs leading-relaxed text-[#57534E]">
+                      Mở Zalo trên điện thoại và quét trực tiếp mã QR này, hoặc bấm vào đây để phóng to mã.
                     </p>
-                    <p className="mt-2 text-sm leading-relaxed text-[#44403C]">
-                      Cảm ơn <strong>{submittedReceipt.name}</strong>. Kỹ thuật viên VietTree sẽ phản hồi tới{' '}
-                      <span className="font-medium text-[#1A1815]">
-                        {submittedReceipt.contact}
-                      </span>{' '}
-                      trong thời gian sớm nhất.
-                    </p>
-                    <button
-                      type="button"
-                      onClick={() => setSubmittedReceipt(null)}
-                      className="mt-5 rounded-lg border border-[#E4DFD3] bg-[#FAF8F3] px-4 py-2 text-xs font-semibold text-[#1A1815] hover:bg-[#F2EFE7]"
-                    >
-                      Gửi yêu cầu khác
-                    </button>
                   </div>
-                ) : (
-                  <form onSubmit={handleSupportSubmit} className="mt-6 space-y-4" noValidate>
-                    <div>
-                      <label
-                        htmlFor="support-name"
-                        className="block text-xs font-semibold text-[#1A1815]"
-                      >
-                        Họ và tên
-                      </label>
-                      <input
-                        id="support-name"
-                        type="text"
-                        required
-                        value={fullName}
-                        onChange={(e) => setFullName(e.target.value)}
-                        placeholder="Ví dụ: Nguyễn Văn Minh"
-                        className="mt-1.5 min-h-[44px] w-full rounded-lg border border-[#E4DFD3] bg-white px-3.5 py-2 text-sm text-[#1A1815] placeholder:text-[#78716C] focus:border-[#B93822] focus:outline-none"
-                      />
-                    </div>
-
-                    <div>
-                      <label
-                        htmlFor="support-contact"
-                        className="block text-xs font-semibold text-[#1A1815]"
-                      >
-                        Email hoặc Số Zalo liên hệ
-                      </label>
-                      <input
-                        id="support-contact"
-                        type="text"
-                        required
-                        value={contactInfo}
-                        onChange={(e) => setContactInfo(e.target.value)}
-                        placeholder="email@example.com hoặc số Zalo"
-                        className="mt-1.5 min-h-[44px] w-full rounded-lg border border-[#E4DFD3] bg-white px-3.5 py-2 text-sm text-[#1A1815] placeholder:text-[#78716C] focus:border-[#B93822] focus:outline-none"
-                      />
-                    </div>
-
-                    <div>
-                      <label
-                        htmlFor="support-topic"
-                        className="block text-xs font-semibold text-[#1A1815]"
-                      >
-                        Nhu cầu hỗ trợ
-                      </label>
-                      <select
-                        id="support-topic"
-                        value={topic}
-                        onChange={(e) => setTopic(e.target.value)}
-                        className="mt-1.5 min-h-[44px] w-full rounded-lg border border-[#E4DFD3] bg-white px-3.5 py-2 text-sm text-[#1A1815] focus:border-[#B93822] focus:outline-none"
-                      >
-                        <option value="Hỗ trợ cài đặt & sử dụng">
-                          Hỗ trợ cài đặt & sử dụng
-                        </option>
-                        <option value="Chuyển dữ liệu từ Excel / phần mềm khác">
-                          Chuyển dữ liệu từ Excel / phần mềm khác
-                        </option>
-                        <option value="Đăng ký bản quyền: Gói Khởi Đầu (Miễn phí - 1 máy)">
-                          Đăng ký bản quyền: Gói Khởi Đầu (Miễn phí - 1 máy)
-                        </option>
-                        <option value="Đăng ký bản quyền: Gói Gia Đình (199.000đ - 2 máy)">
-                          Đăng ký bản quyền: Gói Gia Đình (199.000đ - 2 máy)
-                        </option>
-                        <option value="Đăng ký bản quyền: Gói Đơn vị In ấn & Dòng họ (999.000đ - 10 máy)">
-                          Đăng ký bản quyền: Gói Đơn vị In ấn & Dòng họ (999.000đ - 10 máy)
-                        </option>
-                        <option value="Tư vấn in phả đồ khổ lớn A0">
-                          Tư vấn in phả đồ khổ lớn A0
-                        </option>
-                      </select>
-                    </div>
-
-                    <div>
-                      <label
-                        htmlFor="support-message"
-                        className="block text-xs font-semibold text-[#1A1815]"
-                      >
-                        Nội dung chi tiết
-                      </label>
-                      <textarea
-                        id="support-message"
-                        rows={4}
-                        required
-                        value={message}
-                        onChange={(e) => setMessage(e.target.value)}
-                        placeholder="Mô tả phiên bản Windows hoặc nhu cầu lập phả hệ / in ấn của bạn..."
-                        className="mt-1.5 w-full rounded-lg border border-[#E4DFD3] bg-white px-3.5 py-2.5 text-sm text-[#1A1815] placeholder:text-[#78716C] focus:border-[#B93822] focus:outline-none"
-                      />
-                    </div>
-
-                    {formError && (
-                      <p
-                        role="alert"
-                        className="rounded-lg border border-[#B93822]/30 bg-[#B93822]/8 px-3.5 py-2.5 text-xs font-medium text-[#9C2C19]"
-                      >
-                        {formError}
-                      </p>
-                    )}
-
-                    <button
-                      type="submit"
-                      className="min-h-[46px] w-full rounded-lg bg-[#1A1815] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#332E28] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1A1815]"
-                    >
-                      Gửi yêu cầu hỗ trợ
-                    </button>
-                  </form>
-                )}
+                </button>
               </div>
             </div>
           </div>
@@ -549,7 +418,7 @@ export function DownloadSupportFooter({
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={social.label}
-                  className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#E4DFD3] bg-white text-[#57534E] transition-colors hover:border-[#B93822]/50 hover:text-[#B93822]"
+                  className={`flex h-10 w-10 items-center justify-center rounded-lg border transition-all duration-200 hover:-translate-y-0.5 ${social.buttonClass}`}
                 >
                   <IconComponent />
                 </a>
