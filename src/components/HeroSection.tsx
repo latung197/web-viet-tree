@@ -114,7 +114,7 @@ export function HeroSection({onOpenSearch}: HeroSectionProps) {
           {/* Left Column: Editorial Headline + Concrete Value + Primary CTA */}
           <div className="flex flex-col justify-center lg:col-span-5">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#17594A]">
-              Phần mềm Gia phả Việt Nam · Phiên bản v0.1.1
+              Phần mềm Gia phả Việt Nam · Phiên bản v0.1.0
             </p>
 
             <h1 className="mt-4 font-display text-4xl font-semibold leading-[1.14] tracking-tight text-[#1A1815] sm:text-5xl lg:text-[3.15rem]">
