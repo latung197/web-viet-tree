@@ -31,7 +31,7 @@ export function Navbar({onNavigate}: NavbarProps) {
           className="inline-flex items-center gap-2.5 font-display text-2xl font-bold tracking-tight text-[#1A1815] sm:text-[1.75rem] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B93822]"
         >
           <img
-            src="/assets/aistudio/viettree_ecb80882.png"
+            src="/assets/hinh-anh/logo-viettree.png"
             alt="Logo VietTree"
             width={34}
             height={34}

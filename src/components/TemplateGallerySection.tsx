@@ -41,7 +41,7 @@ const CHART_TEMPLATES: ChartTemplate[] = [
     usageNote:
       'Phù hợp treo chính điện nhà thờ họ hoặc gian thờ gia tiên dịp giỗ tổ, lễ Tết.',
     imageSrc:
-      '/assets/aistudio/Bi_u____gia_ph____ng_S_n_trang_tr__Vi_t_Nam_d85976ba.png',
+      '/assets/hinh-anh/mau-tranh-gia-pha-song-long-trong-dong.png',
     imageAlt:
       'Mẫu gia phả Song Long Trống Đồng trang trí rồng vàng, mái đình, khóm tre và câu đối đỏ hai bên',
     downloadName: 'VietTree-Mau-Song-Long-Trong-Dong.png',

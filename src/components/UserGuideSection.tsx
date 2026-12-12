@@ -77,7 +77,7 @@ export function UserGuideSection({
             </h2>
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-[#57534E]">
-            Mỗi chương được lưu bằng tệp Markdown riêng biệt, dễ dàng bổ sung bài hướng dẫn mới kèm video minh họa.
+            Từng bước cài đặt, tạo dòng họ, thêm thành viên, tính ngày giỗ, in phả đồ và sao lưu, kèm video minh họa.
           </p>
         </div>
 
@@ -151,31 +151,31 @@ export function UserGuideSection({
                   {src: string; alt: string; caption: string}
                 > = {
                   'tai-va-cai-dat': {
-                    src: '/assets/aistudio/image_a9c89ab3.png',
+                    src: '/assets/hinh-anh/giao-dien-cay-gia-pha-viettree.png',
                     alt: 'Giao diện chính phần mềm VietTree sau khi tải và cài đặt trên máy tính Windows',
                     caption:
                       'Ảnh thực tế — Giao diện VietTree sẵn sàng sử dụng ngoại tuyến ngay sau khi cài đặt trên Windows.',
                   },
                   'khoi-tao-pha-he': {
-                    src: '/assets/aistudio/image_7263bc72.png',
+                    src: '/assets/hinh-anh/tong-quan-dong-ho-viettree.png',
                     alt: 'Bảng tổng quan quản lý dòng họ, thống kê thế hệ và lịch ngày giỗ trên VietTree',
                     caption:
                       'Ảnh thực tế — Bảng tổng quan quản lý thành viên, thống kê chi phái và lịch giỗ chạp.',
                   },
                   'nhap-lieu-ket-noi': {
-                    src: '/assets/aistudio/image_b04d411f.png',
+                    src: '/assets/hinh-anh/to-tien-nguoi-chon-viettree.png',
                     alt: 'Màn hình hiển thị tổ tiên người đã chọn và bảng thêm con, vợ, chồng nhanh trên VietTree',
                     caption:
                       'Ảnh thực tế — Hiển thị mạch tổ tiên người đã chọn kèm bảng thêm con, vợ/chồng nhanh.',
                   },
                   'am-duong-lich-gio': {
-                    src: '/assets/aistudio/image_a9c89ab3.png',
+                    src: '/assets/hinh-anh/giao-dien-cay-gia-pha-viettree.png',
                     alt: 'Sơ đồ cây gia phả nhiều thế hệ trực quan trên phần mềm VietTree',
                     caption:
                       'Ảnh thực tế — Cây gia phả cổ điển dọc hiển thị ảnh đại diện và thông tin các đời.',
                   },
                   'xuat-ban-sao-luu': {
-                    src: '/assets/aistudio/image_f1bde548.png',
+                    src: '/assets/hinh-anh/bao-cao-in-an-gia-pha-viettree.png',
                     alt: 'Mẫu báo cáo Cây gia phả dạng bảng và xuất in PDF, Excel, CSV trên VietTree',
                     caption:
                       'Ảnh thực tế — Mẫu Báo cáo và In ấn với bản xem trước trực tiếp (PDF, Excel, CSV).',
@@ -183,7 +183,7 @@ export function UserGuideSection({
                 };
 
                 const activePreview = previewMap[currentGuide.id] ?? {
-                  src: '/assets/aistudio/image_a9c89ab3.png',
+                  src: '/assets/hinh-anh/giao-dien-cay-gia-pha-viettree.png',
                   alt: 'Giao diện phần mềm VietTree',
                   caption: 'Ảnh thực tế từ phần mềm quản lý gia phả VietTree.',
                 };

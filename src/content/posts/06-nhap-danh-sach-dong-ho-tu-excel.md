@@ -1,33 +1,40 @@
 ---
-title: Cách chuẩn bị file Excel để nhập nhanh hàng trăm thành viên vào VietTree
+title: Đã có danh sách dòng họ trên Excel? Cách đưa vào VietTree hiện nay
 slug: nhap-danh-sach-dong-ho-tu-excel
 date: 2026-12-01
 author: Đội ngũ Kỹ thuật VietTree
 category: Hướng dẫn
 readTime: 4 phút đọc
-summary: Hướng dẫn chuẩn hóa các cột Họ tên, Đời thứ, Cha/Mẹ và Năm sinh Âm lịch trong bảng tính Excel để đưa vào VietTree chỉ trong một lần bấm.
+summary: VietTree chưa có chức năng nhập thẳng từ Excel. Bài này hướng dẫn sắp xếp bảng tính để nhập nhanh trên cây gia phả, và các cách khác như nhập GEDCOM hoặc nhờ đội ngũ hỗ trợ.
 coverImage: /src/assets/images/blog_excel_import_1796312548504.jpg
 featured: false
 ---
 
-Nhiều ban liên lạc dòng họ đã tổng hợp sẵn danh sách con cháu trên bảng tính Excel nhưng gặp khó khăn khi vẽ lại thành sơ đồ cây thủ công. Với công cụ **Nhập từ Excel** của VietTree, bạn có thể dựng toàn bộ cây gia phả nhiều đời chỉ trong vài phút.
+Nhiều ban liên lạc dòng họ đã tổng hợp sẵn danh sách con cháu trên bảng tính Excel và muốn đưa vào phần mềm để vẽ cây. Xin nói rõ ngay: **VietTree hiện chưa có chức năng nhập thẳng từ Excel/CSV**. Dưới đây là cách làm nhanh nhất với phiên bản hiện tại.
 
 ![Chuẩn hóa dữ liệu bảng tính gia phả trước khi đưa vào phần mềm VietTree](/src/assets/images/blog_excel_import_1796312548504.jpg)
 
-## Cấu trúc 5 cột cốt lõi cần có
+## Sắp xếp bảng tính trước khi nhập
 
-Để phần mềm tự động nối đúng quan hệ huyết thống cha – con, bạn chỉ cần rà soát 5 cột cơ bản sau trong tệp `.xlsx` hoặc `.csv`:
+Bảng tính gọn gàng giúp nhập tay nhanh và ít nhầm. Nên có các cột sau, sắp xếp theo **đời** từ trên xuống:
 
 | Tên cột | Quy ước nhập | Ví dụ mẫu |
 | :--- | :--- | :--- |
-| Mã thành viên | Số thứ tự duy nhất cho từng người | `VT-001` |
-| Họ và tên | Ghi rõ họ tên húy có dấu Unicode | `Nguyễn Văn An` |
-| Đời thứ | Số nguyên tính từ Thủy tổ | `3` |
-| Mã Cha / Mẹ | Trùng với Mã thành viên của bậc sinh thành | `VT-001` |
-| Ngày sinh / mất | Ghi rõ `(AL)` nếu là ngày Âm lịch | `14/02/1920 (AL)` |
+| STT riêng | Số thứ tự duy nhất cho từng người | `C1-D04-02` |
+| Họ và tên | Ghi đủ dấu tiếng Việt | `Nguyễn Văn An` |
+| Đời thứ | Số tính từ vị tổ (để đối chiếu) | `3` |
+| STT của cha / mẹ | Trùng với STT riêng của cha, mẹ | `C1-D03-01` |
+| Ngày sinh / mất | Ghi rõ `(AL)` nếu là âm lịch | `14/02/1920 (AL)` |
 
-## Mẹo tránh trùng tên khi ghép nhiều chi nhánh
+Đặt STT theo quy tắc `CHI-ĐỜI-THỨ TỰ` giúp phân biệt những người trùng tên ở các nhánh khác nhau.
 
-Trong cùng một dòng họ, việc nhiều đời đặt trùng tên húy rất phổ biến. Hãy luôn gắn **Mã thành viên** theo quy tắc `CHI-DOI-STT` (ví dụ `C1-D04-02`) thay vì nối quan hệ bằng họ tên thuần túy để phần mềm không bao giờ ghép nhầm nhánh.
+## Nhập vào VietTree theo từng đời
 
-> Sau khi nhập xong từ Excel, VietTree sẽ hiển thị bảng kiểm tra nhanh các nút chưa có liên kết cha mẹ để bạn rà soát lại trước khi lưu thành tệp `.vtree`.
+1. Thêm **vị tổ** làm người đầu tiên.
+2. Trên trang **Cây gia phả**, bấm chuột phải vào từng người, chọn **Thêm con mới…**, **Thêm vợ mới…**: phần mềm tự nối quan hệ và tự tính đời, bạn không phải gõ số đời.
+3. Làm lần lượt từng đời theo thứ tự trong bảng tính. Ngày sinh, ngày mất âm lịch chọn **Âm lịch** ngay trong ô ngày.
+
+## Các cách khác
+
+- **Đã có dữ liệu ở phần mềm gia phả khác:** xuất ra tệp **GEDCOM** (`.ged`) rồi dùng **Nhập GEDCOM…** ở trang **Sao lưu và phục hồi**. Phần mềm tạo một dòng họ mới, không đụng tới dữ liệu đang có.
+- **Danh sách quá dài:** nhắn đội ngũ VietTree qua Zalo hoặc Messenger ở cuối trang để được hỗ trợ chuyển dữ liệu.

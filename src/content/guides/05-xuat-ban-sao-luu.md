@@ -2,26 +2,26 @@
 order: 5
 id: xuat-ban-sao-luu
 number: "05"
-title: Xuất Bản In Khổ Lớn & Sao lưu Bảo mật
+title: Xuất Ảnh, PDF, In Phả đồ & Sao lưu
 shortTitle: 05. In ấn & Sao lưu
 duration: 4 phút thực hành
-summary: Dàn trang phả đồ vector sắc nét chuẩn khổ A3/A1/A0 treo nhà thờ họ, đóng gói sách phả ký PDF và tạo bản sao lưu mã hóa dài hạn.
+summary: Xuất cây gia phả ra PDF, ảnh PNG hoặc in khổ A4 đến A0 (cả cây một trang hoặc chia nhiều trang để ghép), in báo cáo, xuất sách gia phả Word, và sao lưu toàn bộ dữ liệu kèm ảnh.
 youtubeUrl: https://www.youtube.com/@TungLe-wl4dx
-youtubeTitle: "Video hướng dẫn: Xuất file in khổ lớn A0 & Sao lưu bảo mật"
+youtubeTitle: "Video hướng dẫn: Xuất PDF in khổ lớn & sao lưu dữ liệu VietTree"
 relatedPostSlug: in-pha-do-kho-lon-treo-nha-tho-ho
-shortcuts: "Ctrl + P=Xem trước bản in Phả đồ | Ctrl + Shift + B=Tạo bản sao lưu mã hóa"
+shortcuts: "0=Xem cả cây vừa khung trước khi xuất | Space=Thu gọn hoặc mở nhánh đang chọn"
 ---
 
-## 1. Chọn bố cục Phả đồ & Khung viền
+## 1. Chọn mẫu cây hoặc tranh gia phả
 
-Chuyển đổi linh hoạt giữa **sơ đồ đứng** (dưới 7 đời) hoặc **sơ đồ ngang** (trên 8 đời), chọn khung hoa văn cổ điển Việt Nam hoặc viền tối giản.
+Trên trang **Cây gia phả**, chọn một trong **23 mẫu** ở ô **Mẫu cây**: cổ điển dọc/ngang, *Cây gọn* cho dòng họ đông, *Sách in* trắng đen, và nhiều mẫu **tranh gia phả** có khung hoa văn, biển, câu đối, rồng, sen, trống đồng. Trang **Thiết kế tranh** cho dời, đổi cỡ, thêm chữ, câu đối, hình và chọn khổ giấy A4–A0.
 
-## 2. Xuất PDF Vector hoặc chia tờ A4 ghép nối
+## 2. Xuất PDF, ảnh hoặc in
 
-Chọn **PDF Vector 300+ DPI** để mang ra nhà in bạt lụa/giấy mỹ thuật khổ lớn, hoặc bật chế độ **In chia trang (Poster Tiling)** nếu tự in A4 tại nhà.
+Bấm **Xuất ảnh, PDF, in…**, chọn **Tệp PDF**, **Ảnh PNG**, **Tệp Excel (vẽ cả cây)** hoặc **In ra máy in**. Với PDF và in: chọn **khổ giấy** A4 đến A0, **hướng**, **Cả cây trên một trang** hoặc **Chia nhiều trang (để dán ghép)** (các trang chồng nhau 6 mm), và **độ nét** 150/200/300 dpi. Phần mềm báo trước sẽ ra bao nhiêu trang. Danh sách, phả hệ chi tiết, ngày giỗ… nằm ở trang **Báo cáo và in ấn** (PDF, Excel, CSV); gói trả phí xuất thêm **sách gia phả Word**.
 
-## 3. Đóng gói Sao lưu Mã hóa AES-256
+## 3. Sao lưu và phục hồi
 
-Chọn **Sao lưu Toàn bộ Dự án (.vtree-backup)** để gộp cây phả hệ, hình ảnh và văn bản tiểu sử vào một tệp duy nhất có mật khẩu bảo vệ.
+Vào **Sao lưu và phục hồi**, bấm **Sao lưu ngay** hoặc **Sao lưu ra tệp…** (ví dụ ra USB). Một bản sao lưu là tệp `.zip` gồm cơ sở dữ liệu và toàn bộ ảnh, tài liệu; phần mềm đọc lại và kiểm tra từng tệp rồi mới báo xong. Bật **sao lưu tự động** (mỗi ngày đến mỗi tháng) để khỏi quên. **Khôi phục từ tệp…** dùng khi chuyển sang máy mới; phần mềm tự sao lưu dữ liệu hiện tại trước khi thay.
 
-> **Lưu ý riêng tư:** Khi xuất bản chia sẻ cho bà con xem trên máy khác, hãy tick **Ẩn số điện thoại và địa chỉ thành viên còn sống** để bảo vệ thông tin cá nhân.
+> **Lưu ý:** Chữ trong tệp PDF là hình ảnh độ nét cao nên dấu tiếng Việt luôn đúng, nhưng không bôi chọn được chữ; muốn in bạt khổ lớn nên chọn 300 dpi. Gói sao lưu **chưa có mật khẩu**: hãy cất USB sao lưu ở nơi an toàn.

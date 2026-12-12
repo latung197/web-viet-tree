@@ -22,23 +22,23 @@ Với **phần mềm gia phả Offline VietTree**:
 
 - **Linh hoạt gói dùng thử miễn phí, thuê theo năm (49.000đ/năm) hoặc mua vĩnh viễn (199.000đ):** Dùng trọn đời không phát sinh phí duy trì nếu chọn gói vĩnh viễn.
 - **Chạy mượt ngay cả khi mất mạng Internet:** Rất thuận tiện khi mang laptop về quê họp họ, ngồi tại nhà thờ họ vùng nông thôn để đối chiếu sổ phả giấy với các cụ cao niên.
-- **Tệp dữ liệu độc lập trên máy:** Toàn bộ hồ sơ, hình ảnh chân dung và phả ký được đóng gói gọn trên ổ cứng của bạn, dễ dàng chép sang USB cất giữ hoặc gửi cho con cháu.
+- **Dữ liệu nằm trên máy:** Toàn bộ hồ sơ, ảnh chân dung và tài liệu nằm trên ổ cứng của bạn; một bản **sao lưu** `.zip` gói tất cả để chép sang USB cất giữ hoặc chuyển sang máy khác.
 
-![Giao diện phần mềm gia phả offline VietTree trên máy tính Windows](/assets/aistudio/image_a9c89ab3.png)
+![Giao diện phần mềm gia phả offline VietTree trên máy tính Windows](/assets/hinh-anh/giao-dien-cay-gia-pha-viettree.png)
 
 ## 2. Bảo mật thông tin riêng tư của các thành viên đang sống
 
 Một cuốn gia phả đầy đủ thường ghi rõ họ tên thật, ngày tháng năm sinh, quê quán, mối quan hệ gia đình và thậm chí số điện thoại liên lạc của hàng trăm người đang sinh sống. Đưa danh sách này lên các hệ thống công cộng tiềm ẩn nguy cơ rò rỉ thông tin cá nhân ngoài ý muốn.
 
-Phần mềm gia phả Offline giải quyết triệt để vấn đề này: mọi dữ liệu chỉ nằm trên máy tính cá nhân của người quản lý phả hệ, kết hợp lớp mã hóa AES-256 khi đặt mật khẩu bảo vệ tệp. Khi cần in ấn hoặc gửi bản xem qua Zalo cho người thân, bạn chủ động chọn xuất bản PDF hoặc ảnh phả đồ chỉ gồm những trường thông tin cần thiết.
+Phần mềm gia phả Offline giải quyết triệt để vấn đề này: mọi dữ liệu chỉ nằm trên máy tính cá nhân của người quản lý phả hệ, và phần mềm không tự gửi dữ liệu gia phả lên mạng. Khi cần in ấn hoặc gửi bản xem qua Zalo cho người thân, bạn chủ động chọn xuất bản PDF hoặc ảnh phả đồ chỉ gồm những trường thông tin cần thiết.
 
 ## 3. Xuất file in khổ lớn sắc nét, không bị giới hạn trình duyệt
 
 Các công cụ làm gia phả chạy trên trình duyệt web thường gặp hiện tượng giật lag khi sơ đồ vượt quá vài trăm thành viên, hoặc xuất ảnh bị vỡ nét khi phóng to khổ A1, A0 để in bạt/lụa treo gian thờ.
 
-Nhờ chạy trực tiếp như một ứng dụng Windows bản địa, **VietTree** xử lý hàng nghìn nút thành viên mượt mà và xuất thẳng tệp PDF Vector, Excel, CSV hoặc ảnh độ phân giải cao chuẩn xác từng đường kẻ nhánh.
+Nhờ chạy trực tiếp như một ứng dụng Windows bản địa, **VietTree** xử lý hàng nghìn nút thành viên mượt mà và xuất thẳng tệp PDF (đến 300 dpi), ảnh PNG, Excel, CSV chuẩn xác từng đường kẻ nhánh.
 
-![Mẫu báo cáo và xem trước bản in trên phần mềm gia phả offline VietTree](/assets/aistudio/image_f1bde548.png)
+![Mẫu báo cáo và xem trước bản in trên phần mềm gia phả offline VietTree](/assets/hinh-anh/bao-cao-in-an-gia-pha-viettree.png)
 
 ## 4. Ai nên chọn phần mềm gia phả Offline VietTree?
 

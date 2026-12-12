@@ -5,21 +5,22 @@ date: 2026-11-29
 author: Lê Hoàng Nam
 category: Lưu trữ Số
 readTime: 5 phút đọc
-summary: Cách các xưởng in quảng cáo và tiệm thiết kế khai thác VietTree để quản lý hàng chục hồ sơ dòng họ, dàn trang nhanh và xuất file in chuẩn màu.
+summary: Cách xưởng in và tiệm thiết kế có thể dùng VietTree để quản lý nhiều hồ sơ dòng họ, dàn tranh gia phả theo mẫu và xuất PDF độ nét cao để in khổ lớn.
 coverImage: /src/assets/images/blog_large_print_1796312548757.jpg
 featured: false
 ---
 
-Nhu cầu phục dựng và in phả đồ treo nhà thờ họ tăng rất mạnh vào dịp cuối năm và mùa Thanh Minh. Thay vì tốn hàng ngày trời ngồi vẽ từng ô chữ nhật thủ công trên phần mềm đồ họa, nhiều đơn vị in ấn đã chuyển sang dùng **VietTree gói Mua vĩnh viễn (199.000đ)** để rút ngắn thời gian dựng cây xuống còn chưa đầy 1 giờ.
+Nhu cầu phục dựng và in phả đồ treo nhà thờ họ tăng mạnh vào dịp cuối năm và mùa Thanh Minh. Thay vì vẽ từng ô chữ nhật bằng phần mềm đồ họa, xưởng in có thể dựng cây bằng **VietTree**: nhập quan hệ một lần, phần mềm tự xếp cây đúng thứ bậc.
 
 ## Quản lý tách biệt hồ sơ cho từng khách hàng
 
-Mỗi gia đình hoặc dòng họ đến đặt in sẽ được lưu thành một tệp `.vtree` độc lập trong thư mục khách hàng của xưởng in:
+Một máy VietTree quản lý được **nhiều dòng họ độc lập**; mỗi khách là một dòng họ riêng, chọn ở ô **Dòng họ** trên thanh trên cùng:
 
-- Dễ dàng mở lại hồ sơ cũ sau vài năm khi khách quay lại bổ sung thêm con cháu mới sinh và đặt in lại bản cập nhật.
-- Không bị giới hạn số lượng dòng họ hay số lần xuất tệp PDF / SVG.
-- Đồng bộ thao tác giữa máy nhập liệu danh sách và máy đứng quầy in khổ lớn trong cùng xưởng.
+- Dễ mở lại hồ sơ cũ khi khách quay lại bổ sung con cháu mới sinh và đặt in bản cập nhật.
+- Không giới hạn số lần xuất PDF, ảnh PNG. Gói Miễn phí cho tối đa 100 người tính trên **mọi dòng họ trong máy**; xưởng in nên dùng gói trả phí để không giới hạn số người.
+- Chuyển hồ sơ sang máy khác bằng bản sao lưu `.zip` (trang **Sao lưu và phục hồi**). Lưu ý gói **Mua vĩnh viễn** dùng trên **1 máy**, gói **Thuê theo năm** dùng trên **3 máy**.
 
-## Xuất Vector giữ nguyên nét chữ khi đưa vào máy in khổ lớn
+## Dàn tranh và xuất file in
 
-File xuất từ VietTree giữ nguyên cấu trúc **Vector & Font chữ nhúng**, giúp thợ in dễ dàng đưa thẳng vào máy in bạt lụa, giấy mỹ thuật hoặc mở tinh chỉnh thêm họa tiết rồng phượng nếu khách có yêu cầu riêng.
+- Chọn một trong các **mẫu tranh gia phả** (khung hoa văn, biển, câu đối, rồng, sen, trống đồng) rồi tinh chỉnh ở trang **Thiết kế tranh**: dời, đổi cỡ, thêm chữ, câu đối, hình SVG của xưởng, chọn khổ A4 đến A0.
+- Xuất **PDF 300 dpi** để đưa vào máy in bạt, lụa hay giấy mỹ thuật. Chữ trong PDF là ảnh độ nét cao nên dấu tiếng Việt luôn đúng, nhưng thợ in không sửa chữ trực tiếp trong tệp được; mọi chỉnh sửa làm trong VietTree rồi xuất lại.

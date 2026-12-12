@@ -1,5 +1,5 @@
 ---
-title: Quy tắc tính Đời và cách xưng hô chuẩn giữa các chi trong ngày giỗ họ
+title: Cách xưng hô trong họ hàng – tính vai vế theo Đời, gọi chú bác cô dì cho đúng
 slug: cach-xung-ho-va-vai-ve-trong-ho-toc
 date: 2026-11-26
 author: Nguyễn Minh Khôi
@@ -23,4 +23,4 @@ Giả sử Thủy tổ là **Đời thứ 1**:
 
 ## Tra cứu nhanh cách xưng hô ngay trên VietTree
 
-Trong cửa sổ xem cây của VietTree, bạn chỉ cần chọn hai thành viên bất kỳ ở hai nhánh khác nhau và nhấn **Xem quan hệ họ hàng**. Phần mềm sẽ chỉ rõ vị **Tổ chung gần nhất**, chênh lệch số **Đời** và gợi ý cách xưng hô đúng chuẩn truyền thống Bắc – Trung – Nam.
+Trên trang **Cây gia phả** của VietTree, bấm vào người thứ nhất rồi **giữ Ctrl và bấm** vào người thứ hai. Bảng **Xưng hô** cho biết hai người gọi nhau thế nào **cả hai chiều**, cách gọi **miền Bắc và miền Nam** đặt cạnh nhau, quan hệ viết ra lời (ví dụ "là em trai của cha của…") và tô sáng **đường nối hai người** trên cây. Nhà bạn gọi khác thì bấm **Nhà mình gọi khác…** để lưu cách gọi riêng của dòng họ.

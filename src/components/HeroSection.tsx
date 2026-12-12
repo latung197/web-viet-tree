@@ -26,28 +26,28 @@ const SOFTWARE_SCREENS: {
   {
     id: 'tree',
     label: 'Cây gia phả',
-    src: '/assets/aistudio/image_a9c89ab3.png',
+    src: '/assets/hinh-anh/giao-dien-cay-gia-pha-viettree.png',
     alt: 'Giao diện cây gia phả nhiều thế hệ trên phần mềm VietTree',
     caption: 'Sơ đồ cây gia phả trực quan · Hiển thị ảnh đại diện, Dâu rể & Con cháu ngoại',
   },
   {
     id: 'ancestors',
     label: 'Tổ tiên người chọn',
-    src: '/assets/aistudio/image_b04d411f.png',
+    src: '/assets/hinh-anh/to-tien-nguoi-chon-viettree.png',
     alt: 'Màn hình hiển thị đường tổ tiên trực hệ của người đã chọn trên phần mềm VietTree',
     caption: 'Truy vết Tổ tiên của người đã chọn · Nổi bật mạch huyết thống từ Thủy tổ & bảng thao tác nhanh',
   },
   {
     id: 'report',
     label: 'Báo cáo & In ấn',
-    src: '/assets/aistudio/image_f1bde548.png',
+    src: '/assets/hinh-anh/bao-cao-in-an-gia-pha-viettree.png',
     alt: 'Mẫu báo cáo gia phả dạng bảng và xem trước bản in trên phần mềm VietTree',
     caption: 'Mẫu Báo cáo & In ấn · Hỗ trợ In ra giấy, Lưu PDF, Lưu Excel & CSV chuẩn Âm – Dương lịch',
   },
   {
     id: 'dashboard',
     label: 'Tổng quan',
-    src: '/assets/aistudio/image_7263bc72.png',
+    src: '/assets/hinh-anh/tong-quan-dong-ho-viettree.png',
     alt: 'Bảng tổng quan thống kê thế hệ, chi phái và lịch ngày giỗ trên phần mềm VietTree',
     caption: 'Bảng tổng quan thống kê số thế hệ, phân chi và nhắc ngày giỗ, sinh nhật sắp tới',
   },
@@ -55,20 +55,20 @@ const SOFTWARE_SCREENS: {
 
 const CAPABILITY_STRIP = [
   {
-    value: '1800 – 2100',
-    label: 'Lịch Vạn Niên Âm – Dương chuẩn Việt Nam',
+    value: '1200 – 2199',
+    label: 'Lịch Âm – Dương Việt Nam, có can chi và tháng nhuận',
   },
   {
-    value: 'AES-256',
-    label: 'Mã hóa tệp gia phả ngoại tuyến trên máy',
+    value: '100% ngoại tuyến',
+    label: 'Dữ liệu chỉ nằm trên máy, không gửi lên mạng',
   },
   {
-    value: 'A0 / Vector',
-    label: 'Xuất phả đồ sắc nét in treo nhà thờ họ',
+    value: 'A4 – A0',
+    label: 'Xuất PDF, ảnh PNG, in ghép nhiều trang treo nhà thờ họ',
   },
   {
-    value: 'Markdown',
-    label: 'Phả ký & bài viết thuần tệp tin, không CSDL',
+    value: '23 mẫu',
+    label: 'Mẫu cây và tranh gia phả có sẵn, tự thiết kế thêm',
   },
 ];
 
@@ -156,7 +156,7 @@ export function HeroSection({onOpenSearch}: HeroSectionProps) {
                     aria-hidden="true"
                   />
                   <span className="truncate">
-                    Tìm nhanh hướng dẫn, bài viết Markdown, âm lịch...
+                    Tìm nhanh hướng dẫn, bài viết, âm lịch...
                   </span>
                 </span>
                 <kbd className="hidden sm:inline-block shrink-0 rounded border border-[#E4DFD3] bg-[#F2EFE7] px-2 py-0.5 font-mono text-[11px] text-[#57534E]">

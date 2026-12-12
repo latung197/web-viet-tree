@@ -10,7 +10,7 @@ interface SearchModalProps {
   onSelectGuide: (guideId: string) => void;
 }
 
-const SUGGESTED_TERMS = ['Âm lịch', 'in A0', 'AES-256', 'Hán Nôm', 'Excel'];
+const SUGGESTED_TERMS = ['Âm lịch', 'in A0', 'Sao lưu', 'Hán Nôm', 'Xưng hô'];
 
 export function SearchModal({
   isOpen,
@@ -65,7 +65,7 @@ export function SearchModal({
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Tìm trong bài viết Markdown và hướng dẫn sử dụng..."
+            placeholder="Tìm trong bài viết và hướng dẫn sử dụng..."
             className="w-full bg-transparent py-1.5 text-sm text-[#1A1815] placeholder:text-[#78716C] focus:outline-none sm:text-base"
           />
           {query && (

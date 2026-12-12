@@ -74,20 +74,20 @@ export function BlogSection({
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#17594A]">
-              Thư viện bài viết Markdown
+              Bài viết về gia phả
             </p>
             <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-[#1A1815] sm:text-4xl">
               Kinh nghiệm lập gia phả & bảo tồn tư liệu dòng họ
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[#57534E] sm:text-[15px]">
-              Toàn bộ bài viết được lưu trực tiếp bằng tệp tin Markdown tĩnh, cập nhật dễ dàng và hiển thị an toàn không qua cơ sở dữ liệu.
+              Cách lập gia phả dòng họ, tính ngày giỗ âm lịch, xưng hô trong họ, số hóa tư liệu và in phả đồ treo nhà thờ họ.
             </p>
           </div>
 
           {/* Internal Markdown Search Bar */}
           <div className="w-full lg:w-[400px]">
             <label htmlFor="markdown-blog-search" className="sr-only">
-              Tìm kiếm nội dung trong các bài viết Markdown và hướng dẫn
+              Tìm kiếm trong các bài viết và hướng dẫn
             </label>
             <div className="relative flex items-center">
               <Search
@@ -269,14 +269,17 @@ export function BlogSection({
                       <span className="text-xs text-[#57534E]">
                         {leadPost.frontmatter.author}
                       </span>
-                      <button
-                        type="button"
-                        onClick={() => onOpenPost(leadPost)}
+                      <a
+                        href={`/bai-viet/${leadPost.frontmatter.slug}/`}
+                        onClick={(e) => {
+                          e.preventDefault();
+                          onOpenPost(leadPost);
+                        }}
                         className="inline-flex min-h-[40px] items-center gap-2 text-sm font-semibold text-[#B93822] transition-colors hover:text-[#9C2C19]"
                       >
                         Đọc toàn văn
                         <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                      </button>
+                      </a>
                     </div>
                   </div>
                 </div>
@@ -331,14 +334,17 @@ export function BlogSection({
                       <span className="text-xs text-[#57534E]">
                         {post.frontmatter.author}
                       </span>
-                      <button
-                        type="button"
-                        onClick={() => onOpenPost(post)}
+                      <a
+                        href={`/bai-viet/${post.frontmatter.slug}/`}
+                        onClick={(e) => {
+                          e.preventDefault();
+                          onOpenPost(post);
+                        }}
                         className="inline-flex min-h-[38px] items-center gap-1.5 text-xs font-semibold text-[#B93822] transition-colors hover:text-[#9C2C19]"
                       >
                         Đọc bài viết
                         <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                      </button>
+                      </a>
                     </div>
                   </article>
                 ))}

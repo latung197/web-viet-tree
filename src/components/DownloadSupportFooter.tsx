@@ -345,7 +345,7 @@ export function DownloadSupportFooter({
                   className="mt-5 flex w-full items-center gap-4 rounded-xl border border-[#E4DFD3] bg-white p-3.5 text-left transition-colors hover:border-[#0068FF]/60"
                 >
                   <img
-                    src="/assets/aistudio/image_a91b6ad5.png"
+                    src="/assets/hinh-anh/ma-qr-zalo-ho-tro-viettree.png"
                     alt="Mã QR Zalo hỗ trợ VietTree"
                     className="h-20 w-20 shrink-0 rounded-lg border border-[#E4DFD3] bg-white p-1 object-contain"
                   />
@@ -374,7 +374,7 @@ export function DownloadSupportFooter({
               className="inline-flex items-center gap-2 font-display text-lg font-bold tracking-tight text-[#1A1815]"
             >
               <img
-                src="/assets/aistudio/viettree_ecb80882.png"
+                src="/assets/hinh-anh/logo-viettree.png"
                 alt="Logo VietTree"
                 width={28}
                 height={28}
@@ -401,10 +401,16 @@ export function DownloadSupportFooter({
               Bảng giá
             </a>
             <a href="#bai-viet" className="hover:text-[#1A1815]">
-              Bài viết Markdown
+              Bài viết
             </a>
             <a href="#tai-ve" className="hover:text-[#1A1815]">
               Tải phần mềm
+            </a>
+            <a href="/bai-viet/" className="hover:text-[#1A1815]">
+              Tất cả bài viết
+            </a>
+            <a href="/huong-dan/" className="hover:text-[#1A1815]">
+              Hướng dẫn chi tiết
             </a>
           </nav>
 

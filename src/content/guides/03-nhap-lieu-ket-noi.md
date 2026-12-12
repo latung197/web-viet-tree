@@ -2,26 +2,26 @@
 order: 3
 id: nhap-lieu-ket-noi
 number: "03"
-title: Nhập liệu Thành viên & Kết nối Quan hệ
+title: Thêm Thành viên & Nối Quan hệ ngay trên Cây
 shortTitle: 03. Nhập liệu & Kết nối
 duration: 5 phút thực hành
-summary: Thêm nhanh cha mẹ, vợ chồng, con cái và nhánh phụ bằng bàn phím hoặc nhập hàng loạt từ bảng tính Excel có sẵn của ban liên lạc dòng họ.
+summary: Thêm con, vợ, chồng, cha mẹ ngay trên cây bằng chuột phải, nối với người đã có, ghi con nuôi, con riêng, nhiều vợ chồng, và gắn ảnh, tài liệu vào hồ sơ từng người.
 youtubeUrl: https://www.youtube.com/@TungLe-wl4dx
-youtubeTitle: "Video hướng dẫn: Nhập liệu nhanh & Nhập từ Excel"
+youtubeTitle: "Video hướng dẫn: Thêm thành viên & nối quan hệ trên VietTree"
 relatedPostSlug: so-hoa-anh-cu-va-tu-lieu-han-nom
-shortcuts: "Tab=Thêm con trực tiếp cho nút đang chọn | Enter=Mở bảng chi tiết tiểu sử"
+shortcuts: "Enter=Mở hồ sơ người đang chọn | ← ↑ → ↓=Chọn người bên cạnh trên cây | Esc=Bỏ chọn"
 ---
 
-## 1. Thêm thành viên trực tiếp trên sơ đồ
+## 1. Thêm người ngay trên cây
 
-Nhấp chọn một thành viên bất kỳ trên cây phả hệ, nhấn phím tắt hoặc biểu tượng **(+)** để thêm **Vợ/Chồng**, **Con trai**, **Con gái** hoặc **Anh chị em** cùng hàng.
+Mở menu **Cây gia phả**, **bấm chuột phải** vào một người và chọn **Thêm con mới…**, **Thêm vợ mới…**, **Thêm chồng mới…**, **Thêm cha mới…** hoặc **Thêm mẹ mới…**. Vợ được tự đặt là *dâu*, chồng là *rể*. Người có nhiều vợ/chồng thì khi thêm con, phần mềm hỏi **"Đây là con của ai?"** để gắn con đúng cuộc hôn nhân.
 
-## 2. Nhập hàng loạt từ tệp Excel / CSV
+## 2. Nối với người đã có, ghi con nuôi, con riêng
 
-Tải mẫu bảng tính VietTree chuẩn (gồm cột *Họ tên*, *Đời thứ*, *Cha/Mẹ*, *Năm sinh Âm-Dương*), điền danh sách và chọn **Nhập từ Excel** để phần mềm tự động nối cây phả hệ.
+Chọn **Nối với người đã có trong dòng họ** để nối một người con, cha mẹ hay vợ chồng đã nhập trước đó. Ở trang **Quan hệ gia đình** bạn chọn **loại quan hệ** cha mẹ – con: ruột, nuôi, kế, nuôi dưỡng/đỡ đầu, và đánh dấu **chưa xác nhận** khi tư liệu chưa chắc. Anh chị em được tự suy ra từ cha mẹ, không phải nhập.
 
-## 3. Đính kèm chân dung & tư liệu phả ký
+## 3. Gắn ảnh và tài liệu vào hồ sơ
 
-Kéo thả ảnh chân dung, bản chụp sắc phong hoặc bài viết tiểu sử Markdown trực tiếp vào thẻ hồ sơ của từng vị tiền nhân.
+Mở hồ sơ, vào thẻ **Ảnh, tài liệu**, bấm **Thêm ảnh hoặc tài liệu…** và chọn nhiều tệp một lúc (ảnh JPG, PNG; tài liệu PDF, Word, Excel). Mỗi tệp có tên, loại (chân dung, mộ phần, giấy tờ…) và nút **Làm ảnh đại diện**. Tệp được sao chép vào kho của phần mềm, tệp gốc giữ nguyên.
 
-> **Mẹo thao tác nhanh:** VietTree hỗ trợ đầy đủ trường hợp tái hôn, con nuôi và tự động phân biệt thứ tự Con trưởng – Con thứ. Dùng ô tìm kiếm nhanh trên thanh công cụ cây để nhảy thẳng tới bất kỳ thành viên nào chỉ sau 2 ký tự gõ.
+> **Mẹo thao tác nhanh:** Bấm kính lúp trên thanh công cụ cây và gõ tên (không cần dấu) để nhảy tới một người. Phần mềm tự kiểm tra quan hệ: chặn vòng lặp (một người là tổ tiên của chính mình) và chặn hai cha ruột hay hai mẹ ruột. Hiện **chưa có** nhập danh sách từ Excel/CSV; có thể nhập tệp GEDCOM từ phần mềm gia phả khác.

@@ -219,7 +219,7 @@ export function FeaturesSection() {
                 02. Nhắc Ngày Giỗ Âm lịch
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-[#57534E]">
-                Tự động quy đổi ngày kỵ Âm lịch sang Dương lịch hàng năm, xử lý chuẩn tháng nhuận và xuất tệp <code className="font-mono text-xs text-[#9C2C19]">.ics</code> gửi vào lịch điện thoại của con cháu.
+                Tự động quy đổi ngày kỵ Âm lịch sang Dương lịch hàng năm, xử lý chuẩn tháng nhuận, nhắc giỗ và sinh nhật sắp tới mỗi lần mở phần mềm.
               </p>
             </div>
             <p className="mt-6 border-t border-[#E4DFD3] pt-4 font-mono text-xs text-[#57534E] tabular-nums">
@@ -237,11 +237,11 @@ export function FeaturesSection() {
                 03. Bảo mật Ngoại tuyến
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-[#57534E]">
-                Không bắt buộc đăng tải thông tin huyết thống lên máy chủ công cộng. Tệp dữ liệu <code className="font-mono text-xs text-[#17594A]">.vtree</code> nằm trên máy bạn và được mã hóa AES-256.
+                Không bắt buộc đăng tải thông tin huyết thống lên máy chủ công cộng. Phần mềm chạy hoàn toàn ngoại tuyến, dữ liệu gia phả và ảnh chỉ nằm trên máy bạn, không tự gửi gì lên mạng.
               </p>
             </div>
             <p className="mt-6 border-t border-[#E4DFD3] pt-4 text-xs font-medium text-[#17594A]">
-              Chủ động ẩn thông tin cá nhân khi chia sẻ
+              Sao lưu tự động, kiểm tra từng tệp, khôi phục an toàn
             </p>
           </div>
 
@@ -256,7 +256,7 @@ export function FeaturesSection() {
                   04. Báo cáo & In Phả đồ Khổ lớn
                 </h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-[#57534E]">
-                  Xem trước đúng như bản in thật, hỗ trợ in thẳng ra giấy, xuất PDF Vector, bảng tính Excel, CSV với đầy đủ ngày mất Dương – Âm lịch và Can Chi.
+                  Xem trước đúng như bản in thật, hỗ trợ in thẳng ra giấy, xuất PDF, bảng tính Excel, CSV và sách gia phả Word với đầy đủ ngày mất Dương – Âm lịch và Can Chi.
                 </p>
                 <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1.5 font-mono text-xs text-[#17594A]">
                   <span>• In ra giấy / PDF</span>
@@ -273,7 +273,7 @@ export function FeaturesSection() {
               <div className="md:col-span-7">
                 <div className="overflow-hidden rounded-lg border border-[#E4DFD3] bg-white">
                   <ResilientImage
-                    src="/assets/aistudio/image_f1bde548.png"
+                    src="/assets/hinh-anh/bao-cao-in-an-gia-pha-viettree.png"
                     alt="Mẫu báo cáo Cây gia phả dạng bảng và xem trước bản in trên phần mềm VietTree"
                     aspectClass="aspect-[16/9]"
                     fallbackTitle="Mẫu Báo cáo & In ấn VietTree"

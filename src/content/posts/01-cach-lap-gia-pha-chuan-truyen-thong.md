@@ -29,15 +29,15 @@ Trong phả ký truyền thống Việt Nam, mỗi vị tiền nhân thường c
 
 | Thuật ngữ | Ý nghĩa truyền thống | Cách nhập trong VietTree |
 | :--- | :--- | :--- |
-| Tên húy | Tên chính thức trong khai sinh hoặc gia phả gốc | Nhập vào trường Họ và Tên chính |
-| Tên tự / Hiệu | Tên chữ, tên gọi khi trưởng thành hoặc hành nghề | Nhập vào mục Tên khác / Tự hiệu |
-| Thụy hiệu | Danh hiệu tôn kính truy tặng sau khi qua đời | Ghi ở phần Phả ký hoặc Danh hiệu |
-| Mộ phần | Tọa độ hoặc địa danh an táng, cải táng | Lưu tại mục An táng & Tọa độ bản đồ |
+| Tên húy | Tên chính thức trong khai sinh hoặc gia phả gốc | Ô **Tên húy** (họ tên thường dùng ghi ở ô **Họ và tên**) |
+| Tên tự / Hiệu | Tên chữ, tên gọi khi trưởng thành hoặc hành nghề | Ô **Tên tự** và **Tên hiệu** |
+| Thụy hiệu | Danh hiệu tôn kính truy tặng sau khi qua đời | Ghi ở ô **Tiểu sử** hoặc **Thông tin bổ sung** |
+| Mộ phần | Địa danh an táng, cải táng | Ô **Nơi an táng** và **ảnh mộ phần** ở thẻ **Đã mất** |
 
 ## 3. Lưu ý khi ghi nhận cả Ngoại tộc và Con gái
 
-Theo quan niệm hiện đại và nhu cầu kết nối gia đình mở rộng, VietTree cho phép hiển thị song song cả con trai lẫn con gái, đồng thời hỗ trợ **liên kết Phả hệ Ngoại** (bên ngoại, thông gia). Bạn có thể bật hoặc tắt hiển thị nhánh ngoại chỉ bằng một cú nhấp chuột khi in phả đồ treo tại nhà thờ họ.
+Theo quan niệm hiện đại và nhu cầu kết nối gia đình mở rộng, VietTree ghi đầy đủ cả con trai lẫn con gái, dâu và rể. Trên cây, phần **nội tộc** luôn hiện; hai ô tích **Dâu, rể** và **Con cháu ngoại** (con của con gái) cho bạn bật hoặc tắt phần bên ngoại chỉ bằng một cú nhấp chuột trước khi in phả đồ treo tại nhà thờ họ.
 
 ## 4. Sao lưu song song bản giấy và tệp tin số
 
-Sau khi hoàn thiện cây phả hệ, hãy dùng tính năng **Xuất Phả ký PDF** kết hợp cùng tệp dữ liệu `.vtree` mã hóa. Đặt một bản in đóng gáy chỉ truyền thống tại từ đường và lưu giữ tệp số trên hai thiết bị độc lập để đảm bảo an toàn qua nhiều thế hệ.
+Sau khi hoàn thiện cây phả hệ, hãy in báo cáo **Phả hệ chi tiết** (PDF) hoặc xuất **sách gia phả Word**, kèm một bản **sao lưu** `.zip` chứa toàn bộ dữ liệu và ảnh. Đặt một bản in đóng gáy chỉ truyền thống tại từ đường và lưu giữ tệp số trên hai thiết bị độc lập để đảm bảo an toàn qua nhiều thế hệ.

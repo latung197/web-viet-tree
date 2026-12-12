@@ -2,26 +2,26 @@
 order: 2
 id: khoi-tao-pha-he
 number: "02"
-title: Khởi tạo Phả hệ & Thiết lập Tộc quy
+title: Tạo Dòng họ & Thêm Vị tổ đầu tiên
 shortTitle: 02. Khởi tạo Phả hệ
 duration: 3 phút thực hành
-summary: Tạo tệp gia phả mới hoàn toàn ngoại tuyến, khai báo thông tin Thủy tổ, tên dòng họ, quê quán gốc và thiết lập mật khẩu bảo vệ AES-256 ngay từ bước đầu.
+summary: Tạo dòng họ mới trong VietTree, thêm vị tổ làm người đầu tiên, nhập ngày tháng khi chỉ biết năm hoặc theo âm lịch, và chia các chi nếu dòng họ đông.
 youtubeUrl: https://www.youtube.com/@TungLe-wl4dx
-youtubeTitle: "Video hướng dẫn: Khởi tạo Phả hệ & Tộc quy trên VietTree"
+youtubeTitle: "Video hướng dẫn: Tạo dòng họ & thêm vị tổ trên VietTree"
 relatedPostSlug: cach-lap-gia-pha-chuan-truyen-thong
-shortcuts: "Ctrl + N=Tạo tệp gia phả mới | Ctrl + S=Lưu và mã hóa nhanh dữ liệu"
+shortcuts: "Enter=Mở hồ sơ người đang chọn trên cây | 0=Xem cả cây vừa khung"
 ---
 
-## 1. Mở trình tạo Gia phả mới
+## 1. Tạo dòng họ mới
 
-Tại màn hình chào mừng VietTree, chọn **Tạo Phả hệ Mới**, đặt tên dòng họ (ví dụ: *Gia phả họ Nguyễn Văn – Chi Đông*) và chọn thư mục lưu trữ trên máy tính Windows của bạn.
+Mở menu **Quản lý dòng họ**, bấm **Tạo dòng họ mới**, nhập tên (ví dụ *Họ Nguyễn – Chi Đông*) rồi bấm **Tạo dòng họ**. Một máy quản lý được nhiều dòng họ; chọn dòng họ đang làm ở ô **Dòng họ** trên thanh trên cùng. Dữ liệu nằm sẵn trong máy, không cần chọn thư mục hay lưu tệp.
 
-## 2. Khai báo Thủy tổ & Đời thứ Nhất
+## 2. Thêm vị tổ (người đầu tiên)
 
-Nhập họ tên húy, tên tự/hiệu, năm sinh – năm mất (nếu khảo cứu được) và quê quán nguyên quán để hệ thống tự động dựng gốc cây phả hệ.
+Bấm **Thêm thành viên đầu tiên**, nhập **họ và tên**, chọn **Nam/Nữ**. Các ô khác tùy chọn: tên húy, tên tự, tên hiệu, quê quán, nơi sinh, ảnh đại diện. Nếu cụ đã mất, mở thẻ **Đã mất** để nhập ngày mất và nơi an táng. Bấm **Lưu thành viên**. Mỗi người được cấp mã tự động `TV0001`, `TV0002`…
 
-## 3. Thiết lập quy tắc xưng hô & màu nhánh
+## 3. Nhập ngày khi thiếu thông tin
 
-Chọn kiểu đánh số **Đời** liên tục hoặc phân theo **Chi – Phái**, bật chế độ phân biệt màu sắc giữa **Nội tộc (Đỏ son)** và **Ngoại tộc (Xanh ngọc bích)**.
+Ô ngày cho phép **chỉ ghi năm**, hoặc năm và tháng; chọn **Âm lịch** (có ô tháng nhuận) nếu ngày bạn có là âm lịch, và đánh dấu **Ước chừng** khi chỉ biết "khoảng năm…". Dưới ô ngày, phần mềm tự hiện ngày theo lịch còn lại và tên can chi.
 
-> **Lưu ý thực tế:** Nên lưu tệp `.vtree` trong thư mục đồng bộ cá nhân (OneDrive hoặc Google Drive riêng tư) để luôn có bản dự phòng tức thì. Nếu chưa xác định rõ năm sinh Thủy tổ, bạn có thể nhập ước lượng theo khoảng thế kỷ (ví dụ: `Khoảng 1780`).
+> **Lưu ý thực tế:** Dòng họ đông thì vào menu **Quản lý các chi** để tạo các chi (Chi trưởng, Chi thứ…) rồi gán từng người vào chi. **Đời thứ** do phần mềm tự tính theo quan hệ cha mẹ – con, không cần tự đánh số.

@@ -56,7 +56,7 @@ export function ZaloQrModal({isOpen, onClose}: ZaloQrModalProps) {
         <div className="p-6 text-center">
           <div className="mx-auto w-fit rounded-xl border border-[#E4DFD3] bg-white p-3 shadow-xs">
             <ResilientImage
-              src="/assets/aistudio/image_a91b6ad5.png"
+              src="/assets/hinh-anh/ma-qr-zalo-ho-tro-viettree.png"
               alt="Mã QR Zalo hỗ trợ phần mềm VietTree"
               loading="eager"
               aspectClass="aspect-square"
@@ -84,7 +84,7 @@ export function ZaloQrModal({isOpen, onClose}: ZaloQrModalProps) {
               <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
             </a>
             <a
-              href="/assets/aistudio/image_a91b6ad5.png"
+              href="/assets/hinh-anh/ma-qr-zalo-ho-tro-viettree.png"
               download="VietTree-Zalo-QR.png"
               className="inline-flex min-h-[42px] flex-1 items-center justify-center gap-2 rounded-lg border border-[#E4DFD3] bg-white px-4 py-2 text-xs font-semibold text-[#1A1815] whitespace-nowrap transition-colors hover:border-[#0068FF] hover:text-[#0068FF]"
             >

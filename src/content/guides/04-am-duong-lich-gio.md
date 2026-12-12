@@ -2,26 +2,26 @@
 order: 4
 id: am-duong-lich-gio
 number: "04"
-title: Chuẩn hóa Âm – Dương lịch & Lịch Giỗ
+title: Âm – Dương lịch, Ngày giỗ & Nhắc lịch
 shortTitle: 04. Âm – Dương lịch
 duration: 2 phút thực hành
-summary: Tự động quy đổi chính xác ngày sinh, ngày mất giữa Âm lịch và Dương lịch từ năm 1800 đến 2100, đồng thời xuất lịch nhắc ngày giỗ sang điện thoại.
+summary: VietTree tự tính ngày giỗ từ ngày mất (âm lịch hoặc dương lịch), có lịch tháng hiện cả ngày âm, công cụ đổi âm – dương lịch, và nhắc giỗ, sinh nhật sắp tới mỗi lần mở phần mềm.
 youtubeUrl: https://www.youtube.com/@TungLe-wl4dx
-youtubeTitle: "Video hướng dẫn: Quy đổi Âm – Dương lịch & Xuất lịch giỗ"
+youtubeTitle: "Video hướng dẫn: Lịch ngày giỗ & đổi Âm – Dương lịch trên VietTree"
 relatedPostSlug: quy-doi-am-duong-lich-va-ngay-gio
-shortcuts: "Ctrl + L=Mở bảng tra cứu Âm – Dương lịch | Ctrl + E=Xuất lịch giỗ định dạng .ics"
+shortcuts: ""
 ---
 
-## 1. Chọn hệ lịch gốc cho từng sự kiện
+## 1. Nhập ngày mất để có ngày giỗ
 
-Khi nhập ngày mất của ông bà tổ tiên, chuyển nút gạt sang **Âm lịch (Việt Nam)**. Hệ thống lập tức tính ngày Dương lịch tương ứng theo múi giờ chuẩn `UTC+7`.
+Trong hồ sơ người đã mất, thẻ **Đã mất**, nhập **ngày mất** theo âm lịch (có ô tháng nhuận) hoặc dương lịch. Phần mềm tự tính ngày giỗ hằng năm: giỗ đầu, giỗ hết, rồi các lần sau. Thiếu ngày hay tháng mất thì phần mềm **không đoán** mà liệt kê người cần bổ sung ở trang **Sự kiện dòng họ**.
 
-## 2. Xử lý tháng nhuận & tháng thiếu
+## 2. Xem lịch và đổi ngày
 
-Với tháng chạp hoặc tháng thiếu 29 ngày, bạn có thể chọn quy ước nhắc trước 1 ngày hoặc vào ngày cuối tháng theo lệ riêng của từng chi họ.
+Trang **Lịch ngày giỗ** hiện lịch tháng hoặc cả năm, mỗi ô có số dương lịch lớn và số âm lịch nhỏ; ngày có giỗ hay sự kiện có nhãn đỏ. Bấm một ngày để xem can chi ngày, tháng, năm. Công cụ **đổi âm lịch ↔ dương lịch** ngay trong trang báo lỗi rõ khi ngày không tồn tại. Lịch tính theo giờ Việt Nam (UTC+7) cho các năm 1200–2199.
 
-## 3. Xuất tệp Lịch Giỗ (.ics) gửi con cháu
+## 3. Nhắc giỗ, sinh nhật và sự kiện
 
-Vào mục **Lịch Giỗ & Sự kiện**, chọn phạm vi 5 năm tới và xuất tệp `.ics` để cả gia đình đồng bộ trực tiếp lên điện thoại iPhone hoặc Android.
+Ở trang **Sự kiện dòng họ** bạn ghi thêm ngày kỵ, lễ họp họ, giỗ riêng, chọn **nhắc trước bao nhiêu ngày** (0–30). Mỗi lần mở phần mềm, các giỗ, sự kiện và sinh nhật sắp tới hiện ở **chuông thông báo** và trên **Dashboard**; danh sách **Sắp tới (60 ngày)** nằm ngay trong trang lịch.
 
-> **Lưu ý:** Nên bật tùy chọn nhắc trước **3 ngày** và **1 ngày** trong tệp `.ics` để con cháu ở xa kịp sắp xếp công việc về dự giỗ.
+> **Lưu ý:** Nhắc lịch chỉ chạy khi phần mềm đang mở, không hiện thông báo khi đã đóng. Muốn có danh sách giấy, vào **Báo cáo và in ấn** chọn báo cáo **Ngày giỗ trong năm** rồi in hoặc lưu PDF, Excel. Quy ước hiện dùng: giỗ ngày 30 gặp tháng thiếu thì cúng ngày 29; mất vào tháng nhuận thì giỗ vào tháng thường cùng số.

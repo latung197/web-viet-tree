@@ -1,25 +1,27 @@
 ---
-title: Vì sao dữ liệu gia phả nên lưu trữ ngoại tuyến và mã hóa AES-256?
+title: Vì sao dữ liệu gia phả nên lưu trữ ngoại tuyến trên máy của gia đình?
 slug: bao-mat-du-lieu-gia-pha-ngoai-tuyen
 date: 2026-10-08
 author: Đội ngũ Kỹ thuật VietTree
 category: Bảo mật
 readTime: 5 phút đọc
-summary: Phân tích rủi ro lộ lọt thông tin cá nhân trên các mạng xã hội gia phả công cộng và kiến trúc lưu trữ cục bộ an toàn tuyệt đối của VietTree.
+summary: Phân tích rủi ro lộ lọt thông tin cá nhân trên các nền tảng gia phả công cộng, và cách VietTree giữ toàn bộ dữ liệu trên máy tính của gia đình bạn.
 coverImage: /src/assets/images/blog_offline_security_1796312547924.jpg
 featured: false
 ---
 
-Một cuốn gia phả đầy đủ chứa đựng rất nhiều thông tin nhạy cảm: họ tên thật, ngày tháng năm sinh, quê quán, nghề nghiệp, địa chỉ cư trú và mối quan hệ huyết thống của hàng trăm người đang sống. Đưa toàn bộ dữ liệu này lên các nền tảng công cộng không kiểm soát tiềm ẩn nhiều rủi ro về quyền riêng tư.
+Một cuốn gia phả đầy đủ chứa đựng rất nhiều thông tin nhạy cảm: họ tên thật, ngày tháng năm sinh, quê quán, nghề nghiệp, nơi cư trú và mối quan hệ huyết thống của hàng trăm người đang sống. Đưa toàn bộ dữ liệu này lên các nền tảng công cộng không kiểm soát tiềm ẩn nhiều rủi ro về quyền riêng tư.
 
 ## Nguyên tắc "Dữ liệu thuộc về Gia đình bạn"
 
-Khác với các dịch vụ buộc bạn tải dữ liệu lên máy chủ bên thứ ba và thu phí thuê bao hàng tháng để duy trì quyền truy cập, **VietTree** tuân thủ kiến trúc **Local-First (Ưu tiên cục bộ)**:
+Khác với các dịch vụ buộc bạn tải dữ liệu lên máy chủ bên thứ ba và thu phí để duy trì quyền truy cập, **VietTree** chạy hoàn toàn trên máy tính Windows của bạn:
 
-- **Không máy chủ trung gian:** Toàn bộ hồ sơ, hình ảnh và phả ký nằm trọn trong một thư mục dự án trên máy tính của bạn.
-- **Mã hóa chuẩn AES-256:** Khi bật mật khẩu bảo vệ tệp `.vtree`, không ai có thể đọc nội dung nếu thiếu khóa giải mã do gia đình nắm giữ.
-- **Tự do sao lưu:** Bạn chủ động sao chép tệp dữ liệu sang ổ cứng rời, USB hoặc dịch vụ lưu trữ đám mây cá nhân (Google Drive, iCloud) sau khi đã mã hóa.
+- **Không máy chủ trung gian:** Hồ sơ, ảnh và tài liệu nằm trong thư mục dữ liệu của phần mềm trên máy bạn. Phần mềm không tự gửi gì lên mạng; chỉ khi bạn tự bấm **Kiểm tra bản mới** thì nó mới hỏi xem có phiên bản mới hay không.
+- **Không mất dữ liệu vì bản quyền:** Hết hạn gói năm hay chuyển máy, dữ liệu vẫn xem, sửa, sao lưu và xuất báo cáo được đầy đủ.
+- **Tự do sao lưu:** Trang **Sao lưu và phục hồi** gói cơ sở dữ liệu cùng toàn bộ ảnh, tài liệu vào một tệp `.zip` và kiểm tra lại từng tệp. Bạn chép tệp này sang USB hay ổ cứng rời để cất giữ.
 
-## Kiểm soát thông tin khi chia sẻ cho thành viên mới
+> Gói sao lưu hiện **chưa có mật khẩu**. Hãy cất USB sao lưu ở nơi an toàn, và cân nhắc khi tải bản sao lưu lên dịch vụ lưu trữ đám mây.
 
-Khi cần gửi cây gia phả cho bà con trong họ xem trên máy tính khác, bạn có thể dùng chế độ **Xuất bản Chỉ đọc (Read-only)** kèm tùy chọn **Ẩn thông tin liên hệ cá nhân của thế hệ còn sống**, vừa giữ tính kết nối họ tộc, vừa tôn trọng sự riêng tư của từng thành viên trẻ.
+## Kiểm soát thông tin khi chia sẻ cho người thân
+
+Khi cần gửi gia phả cho bà con xem, bạn không phải chia sẻ cả dữ liệu. Hãy xuất đúng phần cần gửi: **ảnh PNG hay PDF của cây** (có thể chọn mẫu chỉ hiện họ tên và năm), hoặc một báo cáo ở trang **Báo cáo và in ấn** (danh sách theo đời, phả hệ chi tiết, ngày giỗ trong năm…). Người nhận chỉ thấy những gì có trong tệp bạn gửi.

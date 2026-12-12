@@ -19,12 +19,12 @@ Vào mỗi dịp Thanh Minh hay Giỗ Tổ, một bức phả đồ được in 
 
 ## Thông số kỹ thuật trước khi xuất tệp in
 
-Trong hộp thoại **Xuất bản & In ấn** của VietTree, bạn nên kiểm tra nhanh 3 thông số:
+Trong hộp thoại **Xuất ảnh, PDF, in…** của VietTree, bạn nên kiểm tra nhanh 3 thông số:
 
-1. **Định dạng xuất:** Chọn **PDF Vector (Độ nét vô cực)** thay vì ảnh PNG thông thường để dù phóng to khổ rộng `2.4m x 1.2m` từng nét chữ vẫn sắc sảo.
-2. **Kiểu khung viền cổ điển:** VietTree tích hợp sẵn 4 mẫu khung hoa văn Hồi văn, Trúc lâm và Viền chỉ đơn tối giản phù hợp với không gian từ đường.
+1. **Định dạng và độ nét:** Chọn **Tệp PDF**, khổ giấy đúng khổ in (A4 đến A0) và **độ nét 300 dpi**. Chữ trong PDF là ảnh độ nét cao nên dấu tiếng Việt luôn đúng; khổ càng lớn thì tệp càng nặng, phần mềm tự báo nếu phải giảm độ nét.
+2. **Mẫu tranh:** VietTree có sẵn nhiều mẫu **tranh gia phả**: khung hoa văn đồng, viền chữ triện, viền hồi văn, trúc, rồng, sen, trống đồng, cùng các mẫu tối giản và *Sách in* trắng đen. Trang **Thiết kế tranh** cho tinh chỉnh thêm chữ, câu đối, hình.
 3. **Cỡ chữ tối thiểu trên bản in thực tế:** Đảm bảo chiều cao chữ họ tên tối thiểu đạt `6mm` trên khổ giấy thành phẩm để người cao tuổi dễ đọc ở khoảng cách đứng bình thường.
 
 ## Mẹo chia nhiều tờ A3/A4 ghép nối khi tự in tại nhà
 
-Nếu chưa kịp mang ra nhà in khổ lớn, hãy bật tùy chọn **In chia trang (Poster Tiling)** để máy in văn phòng A4 tự động chia cây gia phả thành từng mảnh có sẵn dấu căn lề ghép nối rất chính xác.
+Nếu chưa kịp mang ra nhà in khổ lớn, hãy chọn **Chia nhiều trang (để dán ghép)**: phần mềm chia cây thành từng tờ A4/A3, các tờ chồng lên nhau 6 mm và mỗi tờ ghi "Trang N/M (hàng r, cột c)" để ghép đúng thứ tự.

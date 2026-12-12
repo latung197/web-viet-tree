@@ -25,9 +25,9 @@ Bạn không nhất thiết phải thuê dịch vụ chuyên nghiệp nếu nắ
 VietTree không chỉ lưu cây quan hệ mà còn đóng vai trò một **tủ lưu trữ tư liệu dòng họ**. Khi đính kèm tài liệu vào hồ sơ của từng cụ:
 
 - Đặt tên tệp theo cấu trúc `doi-[so]-[ho-ten]-[nam].jpg` để dễ đối chiếu khi mở thư mục gốc.
-- Đính kèm cả **bản chụp gốc chữ Hán Nôm** lẫn **bản phiên âm – dịch nghĩa Quốc ngữ** trong cùng một mục Tư liệu.
-- Ghi chú rõ tên người cung cấp tư liệu và năm sưu tầm để giữ tính xác thực lịch sử.
+- Đính kèm cả **bản chụp gốc chữ Hán Nôm** lẫn **bản phiên âm – dịch nghĩa Quốc ngữ** ở thẻ **Ảnh, tài liệu** của cùng một người (ảnh JPG, PNG; tài liệu PDF, Word).
+- Ghi tên người cung cấp tư liệu ở ô **Người cung cấp thông tin** và nguồn ở ô **Nguồn xác minh** (thẻ Tiểu sử) để giữ tính xác thực lịch sử.
 
 ## Khôi phục nhẹ độ tương phản chữ mờ
 
-Với các trang giấy dó ố vàng, bạn có thể dùng công cụ cân chỉnh sáng tối tích hợp sẵn trong trình xem ảnh của VietTree để làm nổi bật nét mực đen mà không làm sai lệch hiện trạng bản gốc. Tệp gốc ban đầu luôn được giữ nguyên vẹn trong kho lưu trữ.
+Với các trang giấy dó ố vàng, hãy chỉnh sáng tối bằng phần mềm xem ảnh của Windows hoặc điện thoại **trước khi** thêm vào VietTree (VietTree chưa có công cụ chỉnh ảnh), và giữ một bản chụp gốc chưa chỉnh. Khi thêm, VietTree sao chép tệp vào kho của mình, tệp trên máy bạn giữ nguyên.
