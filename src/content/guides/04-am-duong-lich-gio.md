@@ -1,9 +1,9 @@
 ---
-order: 3
+order: 4
 id: am-duong-lich-gio
-number: "03"
+number: "04"
 title: Chuẩn hóa Âm – Dương lịch & Lịch Giỗ
-shortTitle: 03. Âm – Dương lịch
+shortTitle: 04. Âm – Dương lịch
 duration: 2 phút thực hành
 summary: Tự động quy đổi chính xác ngày sinh, ngày mất giữa Âm lịch và Dương lịch từ năm 1800 đến 2100, đồng thời xuất lịch nhắc ngày giỗ sang điện thoại.
 youtubeUrl: https://www.youtube.com/@TungLe-wl4dx

@@ -1,9 +1,9 @@
 ---
-order: 1
+order: 2
 id: khoi-tao-pha-he
-number: "01"
+number: "02"
 title: Khởi tạo Phả hệ & Thiết lập Tộc quy
-shortTitle: 01. Khởi tạo Phả hệ
+shortTitle: 02. Khởi tạo Phả hệ
 duration: 3 phút thực hành
 summary: Tạo tệp gia phả mới hoàn toàn ngoại tuyến, khai báo thông tin Thủy tổ, tên dòng họ, quê quán gốc và thiết lập mật khẩu bảo vệ AES-256 ngay từ bước đầu.
 youtubeUrl: https://www.youtube.com/@TungLe-wl4dx

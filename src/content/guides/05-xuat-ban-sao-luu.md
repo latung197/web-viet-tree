@@ -1,9 +1,9 @@
 ---
-order: 4
+order: 5
 id: xuat-ban-sao-luu
-number: "04"
+number: "05"
 title: Xuất Bản In Khổ Lớn & Sao lưu Bảo mật
-shortTitle: 04. In ấn & Sao lưu
+shortTitle: 05. In ấn & Sao lưu
 duration: 4 phút thực hành
 summary: Dàn trang phả đồ vector sắc nét chuẩn khổ A3/A1/A0 treo nhà thờ họ, đóng gói sách phả ký PDF và tạo bản sao lưu mã hóa dài hạn.
 youtubeUrl: https://www.youtube.com/@TungLe-wl4dx

@@ -150,6 +150,12 @@ export function UserGuideSection({
                   string,
                   {src: string; alt: string; caption: string}
                 > = {
+                  'tai-va-cai-dat': {
+                    src: '/assets/aistudio/image_a9c89ab3.png',
+                    alt: 'Giao diện chính phần mềm VietTree sau khi tải và cài đặt trên máy tính Windows',
+                    caption:
+                      'Ảnh thực tế — Giao diện VietTree sẵn sàng sử dụng ngoại tuyến ngay sau khi cài đặt trên Windows.',
+                  },
                   'khoi-tao-pha-he': {
                     src: '/assets/aistudio/image_7263bc72.png',
                     alt: 'Bảng tổng quan quản lý dòng họ, thống kê thế hệ và lịch ngày giỗ trên VietTree',

@@ -9,56 +9,58 @@ interface PricingTier {
   recommended?: boolean;
   features: string[];
   ctaLabel: string;
+  planNotice: string;
 }
 
 const PRICING_TIERS: PricingTier[] = [
   {
-    id: 'khoi-dau',
-    name: 'Khởi Đầu',
-    audience: 'Cá nhân tìm hiểu & lập thử gia phả trên 1 máy tính',
+    id: 'mien-phi',
+    name: 'Gói Miễn Phí',
+    audience: 'Dành cho cá nhân trải nghiệm lập gia phả cơ bản ngay trên máy tính',
     price: '0đ',
-    unit: 'Miễn phí · Cài trên 1 máy',
+    unit: 'Miễn phí hoàn toàn · Không cần đăng ký thẻ',
     features: [
-      'Lưu tối đa 100 thành viên trong 1 tệp gia phả',
-      'Vẽ cây gia phả đứng & ngang trực quan',
-      'Quy đổi Âm – Dương lịch từ 1900 đến 2050',
-      'Lưu trữ cục bộ 100% trên máy tính',
-      'Xuất ảnh PNG xem thử trên điện thoại',
+      'Lưu tối đa 100 thành viên',
+      'Vẽ cây gia phả trực quan, tự động căn chỉnh nhánh',
+      'Xuất báo cáo in ấn',
+      'Lưu trữ cục bộ 100% trên máy đảm bảo tính riêng tư bảo mật',
+      'Xuất ảnh cây gia phả gửi người thân',
     ],
     ctaLabel: 'Tải bản Miễn phí',
+    planNotice: 'Gói Miễn Phí (0đ · Lưu tối đa 100 thành viên)',
   },
   {
-    id: 'gia-dinh',
-    name: 'Gia Đình',
-    audience: 'Gia đình & một dòng họ cần lưu giữ, in ấn và nhắc giỗ',
+    id: 'theo-nam',
+    name: 'Gói Thuê Theo Năm',
+    audience: 'Phù hợp cho dòng họ cần lập cây không giới hạn và đóng sách gia phả',
+    price: '49.000đ',
+    unit: '49.000đ / năm · Gia hạn linh hoạt',
+    features: [
+      'Đầy đủ chức năng vẽ cây & xuất báo cáo như gói Miễn phí',
+      'Không giới hạn số lượng thành viên trong gia phả',
+      'Thêm chức năng xuất sách gia phả dòng họ',
+      'Xuất ảnh cây gia phả độ nét cao gửi người thân',
+      'Lưu trữ cục bộ 100% trên máy đảm bảo tính riêng tư bảo mật',
+    ],
+    ctaLabel: 'Chọn gói Thuê theo năm',
+    planNotice: 'Gói Thuê Theo Năm (49.000đ / năm)',
+  },
+  {
+    id: 'vinh-vien',
+    name: 'Gói Mua Vĩnh Viễn',
+    audience: 'Trọn gói cho gia đình và dòng họ sử dụng lâu dài qua nhiều thế hệ',
     price: '199.000đ',
-    unit: 'Thanh toán 1 lần · Cài tối đa 2 máy',
+    unit: 'Mua một lần · Dùng cả đời không phát sinh phí',
     recommended: true,
     features: [
-      'Cài đặt bản quyền trọn đời cho 2 máy tính',
-      'Không giới hạn số đời & số thành viên trong họ',
-      'Xuất PDF Vector khổ lớn A3, A1, A0 sắc nét',
-      'Lịch Vạn Niên 1800 – 2100 & xuất lịch giỗ .ics',
-      'Mã hóa tệp gia phả chuẩn AES-256 bảo mật',
-      'Viết Phả ký bằng Markdown kèm ảnh tư liệu',
+      'Bao gồm tất cả các chức năng hiện có (không giới hạn thành viên, xuất sách gia phả, báo cáo in ấn...)',
+      'Tự động mở khóa các chức năng sắp phát hành sau này',
+      'Trọn gói mua một lần dùng cả đời, không phát sinh phí duy trì',
+      'Lưu trữ cục bộ 100% trên máy đảm bảo tính riêng tư bảo mật',
+      'Xuất ảnh cây gia phả & tài liệu sắc nét gửi người thân',
     ],
-    ctaLabel: 'Chọn gói Gia Đình (2 máy)',
-  },
-  {
-    id: 'in-an-dong-ho',
-    name: 'Đơn vị In ấn & Dòng họ',
-    audience: 'Tiệm in ấn, thiết kế phả đồ & Ban liên lạc nhận làm nhiều họ',
-    price: '999.000đ',
-    unit: 'Thanh toán 1 lần · Cài tối đa 10 máy',
-    features: [
-      'Cài đặt đồng bộ cho 10 máy tính tại xưởng hoặc chi nhánh',
-      'Quản lý nhiều dòng họ & tạo không giới hạn hồ sơ khách',
-      'Xuất bản & in ấn khổ lớn không giới hạn số lần',
-      'Trọn bộ khung hoa văn Hán – Nôm & viền cổ điển in bạt/lụa',
-      'Nhập liệu nhanh từ Excel & gộp nhánh từ nhiều máy',
-      'Hỗ trợ kỹ thuật 1-1 & bàn giao quy trình xuất file in chuẩn',
-    ],
-    ctaLabel: 'Đăng ký gói 10 máy',
+    ctaLabel: 'Chọn gói Vĩnh viễn (199k)',
+    planNotice: 'Gói Mua Vĩnh Viễn (199.000đ · Dùng cả đời)',
   },
 ];
 
@@ -79,12 +81,12 @@ export function PricingSection({onSelectPlan}: PricingSectionProps) {
               Bảng giá minh bạch
             </p>
             <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-[#1A1815] sm:text-4xl">
-              Mua một lần theo số máy, không phí duy trì hàng tháng
+              Linh hoạt dùng thử miễn phí, thuê theo năm hoặc mua trọn đời
             </h2>
           </div>
 
           <p className="max-w-sm text-sm leading-relaxed text-[#57534E]">
-            Tách biệt rõ gói dùng cho gia đình (2 máy) và gói thương mại cho đơn vị in ấn, thiết kế gia phả chuyên nghiệp (10 máy).
+            3 gói rõ ràng phù hợp từ nhu cầu lập phả gia đình nhỏ đến quản lý dòng họ lớn và xuất sách gia phả truyền đời.
           </p>
         </div>
 
@@ -105,7 +107,7 @@ export function PricingSection({onSelectPlan}: PricingSectionProps) {
                   </h3>
                   {tier.recommended && (
                     <span className="text-xs font-semibold text-[#17594A] whitespace-nowrap">
-                      Phổ biến nhất
+                      Khuyên dùng
                     </span>
                   )}
                 </div>
@@ -139,15 +141,7 @@ export function PricingSection({onSelectPlan}: PricingSectionProps) {
               <div className="mt-8">
                 <button
                   type="button"
-                  onClick={() =>
-                    onSelectPlan(
-                      tier.id === 'khoi-dau'
-                        ? 'Gói Khởi Đầu (Miễn phí - 1 máy)'
-                        : tier.id === 'gia-dinh'
-                          ? 'Gói Gia Đình (199.000đ - 2 máy)'
-                          : 'Gói Đơn vị In ấn & Dòng họ (999.000đ - 10 máy)',
-                    )
-                  }
+                  onClick={() => onSelectPlan(tier.planNotice)}
                   className={`min-h-[46px] w-full rounded-lg px-4 py-3 text-sm font-semibold transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 ${
                     tier.recommended
                       ? 'bg-[#B93822] text-white hover:bg-[#9C2C19] focus-visible:outline-[#B93822]'
@@ -162,7 +156,7 @@ export function PricingSection({onSelectPlan}: PricingSectionProps) {
         </div>
 
         <p className="mt-6 text-center text-xs text-[#57534E]">
-          Các đơn vị in ấn khi kích hoạt gói 10 máy được cấp quyền sử dụng thương mại để thiết kế và in phả đồ cho khách hàng không giới hạn số lượt xuất tệp.
+          Mọi gói đều lưu trữ dữ liệu cục bộ 100% trên máy tính của bạn. Gói Mua Vĩnh Viễn 199.000đ chỉ thanh toán một lần, dùng trọn đời và được hưởng trọn các tính năng phát hành mới.
         </p>
       </div>
     </section>

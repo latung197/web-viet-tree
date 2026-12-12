@@ -20,7 +20,7 @@ Nhiều website lập gia phả trực tuyến yêu cầu đóng phí thuê bao 
 
 Với **phần mềm gia phả Offline VietTree**:
 
-- **Mua bản quyền một lần dùng trọn đời** theo máy, không phát sinh cước duy trì hàng tháng.
+- **Linh hoạt gói dùng thử miễn phí, thuê theo năm (49.000đ/năm) hoặc mua vĩnh viễn (199.000đ):** Dùng trọn đời không phát sinh phí duy trì nếu chọn gói vĩnh viễn.
 - **Chạy mượt ngay cả khi mất mạng Internet:** Rất thuận tiện khi mang laptop về quê họp họ, ngồi tại nhà thờ họ vùng nông thôn để đối chiếu sổ phả giấy với các cụ cao niên.
 - **Tệp dữ liệu độc lập trên máy:** Toàn bộ hồ sơ, hình ảnh chân dung và phả ký được đóng gói gọn trên ổ cứng của bạn, dễ dàng chép sang USB cất giữ hoặc gửi cho con cháu.
 
@@ -44,8 +44,8 @@ Nhờ chạy trực tiếp như một ứng dụng Windows bản địa, **VietT
 
 | Nhu cầu sử dụng | Lợi ích nổi bật của VietTree Offline |
 | :--- | :--- |
-| Gia đình & Dòng họ (2 máy) | Lưu trữ trọn đời tại gia, tự động quy đổi Âm – Dương lịch nhắc ngày giỗ chạp |
+| Gia đình & Dòng họ lớn | Lưu trữ không giới hạn thành viên, xuất sách gia phả dòng họ & báo cáo in ấn |
 | Người lớn tuổi ít rành công nghệ | Giao diện tiếng Việt rõ ràng, thao tác thêm cha mẹ – con cháu trực quan |
-| Đơn vị in ấn & thiết kế phả đồ | Quản lý nhiều dòng họ tách biệt trên 10 máy, xuất file in khổ lớn không giới hạn |
+| Đơn vị in ấn & thiết kế phả đồ | Quản lý nhiều hồ sơ dòng họ tách biệt, xuất file in khổ lớn sắc nét |
 
 Bạn có thể tải ngay bản dùng thử miễn phí của **VietTree cho Windows 10 / 11** ở cuối trang để tự trải nghiệm cách tạo cây gia phả Offline gọn nhẹ và an toàn cho gia đình mình.

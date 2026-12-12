@@ -1,9 +1,9 @@
 ---
-order: 2
+order: 3
 id: nhap-lieu-ket-noi
-number: "02"
+number: "03"
 title: Nhập liệu Thành viên & Kết nối Quan hệ
-shortTitle: 02. Nhập liệu & Kết nối
+shortTitle: 03. Nhập liệu & Kết nối
 duration: 5 phút thực hành
 summary: Thêm nhanh cha mẹ, vợ chồng, con cái và nhánh phụ bằng bàn phím hoặc nhập hàng loạt từ bảng tính Excel có sẵn của ban liên lạc dòng họ.
 youtubeUrl: https://www.youtube.com/@TungLe-wl4dx
