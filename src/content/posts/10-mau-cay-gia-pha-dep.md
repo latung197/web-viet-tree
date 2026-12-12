@@ -62,4 +62,4 @@ Vẽ tay hay dùng phần mềm đồ họa thì mỗi lần thêm một ngườ
 2. Muốn chỉnh tranh theo ý mình, mở trang **Thiết kế tranh**: dời, đổi cỡ cây, thêm chữ, câu đối, biển, hoa sen, hình rồng, chọn khổ A4 đến A0.
 3. Bấm **Xuất ảnh, PDF, in…** để lưu PDF độ nét 300 dpi mang ra tiệm in, hoặc chia nhiều tờ A4/A3 để tự in và dán ghép.
 
-Gói Miễn phí của VietTree dùng tới 100 thành viên, đủ để thử mọi mẫu cây với gia đình của bạn.
+Gói Miễn phí của VietTree dùng cho 1 dòng họ, tới 100 thành viên, đủ để thử mọi mẫu cây với gia đình của bạn.

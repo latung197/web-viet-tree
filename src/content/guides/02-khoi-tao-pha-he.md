@@ -14,7 +14,7 @@ shortcuts: "Enter=Mở hồ sơ người đang chọn trên cây | 0=Xem cả c�
 
 ## 1. Tạo dòng họ mới
 
-Mở menu **Quản lý dòng họ**, bấm **Tạo dòng họ mới**, nhập tên (ví dụ *Họ Nguyễn – Chi Đông*) rồi bấm **Tạo dòng họ**. Một máy quản lý được nhiều dòng họ; chọn dòng họ đang làm ở ô **Dòng họ** trên thanh trên cùng. Dữ liệu nằm sẵn trong máy, không cần chọn thư mục hay lưu tệp.
+Mở menu **Quản lý dòng họ**, bấm **Tạo dòng họ mới**, nhập tên (ví dụ *Họ Nguyễn – Chi Đông*) rồi bấm **Tạo dòng họ**. Gói Miễn phí quản lý 1 dòng họ (tối đa 100 người); gói Thuê theo năm và Mua vĩnh viễn quản lý được nhiều dòng họ, chọn dòng họ đang làm ở ô **Dòng họ** trên thanh trên cùng. Dữ liệu nằm sẵn trong máy, không cần chọn thư mục hay lưu tệp.
 
 ## 2. Thêm vị tổ (người đầu tiên)
 

@@ -36,5 +36,5 @@ Bảng tính gọn gàng giúp nhập tay nhanh và ít nhầm. Nên có các c�
 
 ## Các cách khác
 
-- **Đã có dữ liệu ở phần mềm gia phả khác:** xuất ra tệp **GEDCOM** (`.ged`) rồi dùng **Nhập GEDCOM…** ở trang **Sao lưu và phục hồi**. Phần mềm tạo một dòng họ mới, không đụng tới dữ liệu đang có.
+- **Đã có dữ liệu ở phần mềm gia phả khác:** xuất ra tệp **GEDCOM** (`.ged`) rồi dùng **Nhập GEDCOM…** ở trang **Sao lưu và phục hồi**. Phần mềm tạo một dòng họ mới, không đụng tới dữ liệu đang có (gói Miễn phí chỉ có 1 dòng họ, nên nhập khi máy chưa có dòng họ nào).
 - **Danh sách quá dài:** nhắn đội ngũ VietTree qua Zalo hoặc Messenger ở cuối trang để được hỗ trợ chuyển dữ liệu.

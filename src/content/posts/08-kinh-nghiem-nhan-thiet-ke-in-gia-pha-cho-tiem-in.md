@@ -14,10 +14,10 @@ Nhu cầu phục dựng và in phả đồ treo nhà thờ họ tăng mạnh và
 
 ## Quản lý tách biệt hồ sơ cho từng khách hàng
 
-Một máy VietTree quản lý được **nhiều dòng họ độc lập**; mỗi khách là một dòng họ riêng, chọn ở ô **Dòng họ** trên thanh trên cùng:
+Với gói **Thuê theo năm** hoặc **Mua vĩnh viễn**, một máy VietTree quản lý được **nhiều dòng họ độc lập** (gói Miễn phí chỉ 1 dòng họ); mỗi khách là một dòng họ riêng, chọn ở ô **Dòng họ** trên thanh trên cùng:
 
 - Dễ mở lại hồ sơ cũ khi khách quay lại bổ sung con cháu mới sinh và đặt in bản cập nhật.
-- Không giới hạn số lần xuất PDF, ảnh PNG. Gói Miễn phí cho tối đa 100 người tính trên **mọi dòng họ trong máy**; xưởng in nên dùng gói trả phí để không giới hạn số người.
+- Không giới hạn số lần xuất PDF, ảnh PNG. Gói Miễn phí chỉ quản lý **1 dòng họ**, tối đa 100 người; xưởng in nên dùng gói trả phí để không giới hạn số dòng họ và số người.
 - Chuyển hồ sơ sang máy khác bằng bản sao lưu `.zip` (trang **Sao lưu và phục hồi**). Lưu ý gói **Mua vĩnh viễn** dùng trên **1 máy**, gói **Thuê theo năm** dùng trên **3 máy**.
 
 ## Dàn tranh và xuất file in

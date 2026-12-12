@@ -20,14 +20,14 @@ const PRICING_TIERS: PricingTier[] = [
     price: '0đ',
     unit: 'Miễn phí hoàn toàn · Không cần đăng ký thẻ',
     features: [
-      'Lưu tối đa 100 thành viên',
+      'Quản lý 1 dòng họ, tối đa 100 thành viên',
       'Vẽ cây gia phả trực quan, tự động căn chỉnh nhánh',
       'Xuất báo cáo in ấn',
       'Lưu trữ cục bộ 100% trên máy đảm bảo tính riêng tư bảo mật',
       'Xuất ảnh cây gia phả gửi người thân',
     ],
     ctaLabel: 'Tải bản Miễn phí',
-    planNotice: 'Gói Miễn Phí (0đ · Lưu tối đa 100 thành viên)',
+    planNotice: 'Gói Miễn Phí (0đ · 1 dòng họ, tối đa 100 thành viên)',
   },
   {
     id: 'theo-nam',
@@ -37,7 +37,7 @@ const PRICING_TIERS: PricingTier[] = [
     unit: '49.000đ / năm · Gia hạn linh hoạt',
     features: [
       'Đầy đủ chức năng vẽ cây & xuất báo cáo như gói Miễn phí',
-      'Không giới hạn số lượng thành viên trong gia phả',
+      'Không giới hạn số dòng họ và số thành viên',
       'Thêm chức năng xuất sách gia phả dòng họ',
       'Xuất ảnh cây gia phả độ nét cao gửi người thân',
       'Lưu trữ cục bộ 100% trên máy đảm bảo tính riêng tư bảo mật',
@@ -53,7 +53,7 @@ const PRICING_TIERS: PricingTier[] = [
     unit: 'Mua một lần · Dùng cả đời không phát sinh phí',
     recommended: true,
     features: [
-      'Bao gồm tất cả các chức năng hiện có (không giới hạn thành viên, xuất sách gia phả, báo cáo in ấn...)',
+      'Bao gồm tất cả các chức năng hiện có (không giới hạn dòng họ và thành viên, xuất sách gia phả, báo cáo in ấn...)',
       'Tự động mở khóa các chức năng sắp phát hành sau này',
       'Trọn gói mua một lần dùng cả đời, không phát sinh phí duy trì',
       'Lưu trữ cục bộ 100% trên máy đảm bảo tính riêng tư bảo mật',
