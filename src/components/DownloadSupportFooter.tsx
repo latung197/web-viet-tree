@@ -9,11 +9,11 @@ import {
 } from 'lucide-react';
 
 const OFFICIAL_RELEASE = {
-  version: 'v0.1.0',
+  version: 'v0.1.1',
   label: 'Bộ cài đặt Windows (.exe)',
   arch: 'Windows 64-bit · Trình cài đặt chuẩn',
   downloadUrl:
-    'https://github.com/latung197/updateviettree/releases/download/v0.1.0/VietTree-Setup-0.1.0.exe',
+    'https://github.com/latung197/updateviettree/releases/download/v0.1.1/VietTree-Setup-0.1.1.exe',
   requirement: 'Windows 10 / 11 (64-bit)',
 };
 

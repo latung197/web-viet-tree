@@ -14,11 +14,11 @@ shortcuts: "Ctrl + J=Mở danh sách tải xuống trên trình duyệt | Win + 
 
 ## 1. Tải bộ cài đặt chính thức từ trang chủ
 
-Nhấn nút **Tải phần mềm** trên thanh menu (hoặc kéo xuống mục tải về ở cuối trang), sau đó bấm **Tải xuống VietTree v0.1.0 (.exe)** để tải bộ cài đặt chính thức cho Windows 10 / Windows 11 (64-bit).
+Nhấn nút **Tải phần mềm** trên thanh menu (hoặc kéo xuống mục tải về ở cuối trang), sau đó bấm **Tải xuống VietTree v0.1.1 (.exe)** để tải bộ cài đặt chính thức cho Windows 10 / Windows 11 (64-bit).
 
 ## 2. Chạy tệp cài đặt trên máy tính Windows
 
-Mở thư mục **Downloads (Tải xuống)** trên máy tính và nháy đúp chuột vào tệp `VietTree-Setup-0.1.0.exe` vừa tải về:
+Mở thư mục **Downloads (Tải xuống)** trên máy tính và nháy đúp chuột vào tệp `VietTree-Setup-0.1.1.exe` vừa tải về:
 
 - Nếu Windows SmartScreen hiển thị hộp thoại xác nhận phần mềm mới tải từ Internet, bấm vào dòng chữ **More info (Thông tin thêm)** rồi chọn nút **Run anyway (Vẫn chạy)**.
 - Chọn thư mục cài đặt (giữ nguyên mặc định nếu không cần thay đổi) và nhấn **Next / Install** cho tới khi hoàn tất.
